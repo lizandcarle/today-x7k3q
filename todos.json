@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28",
- "updated": "2026-11-27 18:20 GT",
- "note": "Saturday in Mexico City: Lily's 21st, Salón Tenampa at 19:00, cold rain all day. Ballet Folklórico is Sunday 20:30. Work waits until Tue 1 Dec. Mef-Trellis is the main list.",
+ "date": "2026-11-29",
+ "updated": "2026-11-28 18:15 GT",
+ "note": "Sunday in Mexico City: return check-in from 18:55, SAT QR, Ballet Folklórico at 20:30. Work waits in Trellis under 'Back Tue 1 Dec'.",
  "items": [
   {
    "id": "trellis",
@@ -11,24 +11,21 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "sat-lily",
-   "text": "🎂 Lily turns 21 today: call her (Las Mañanitas from Tenampa, 19:00 CDMX = 20:00 ET)",
-   "category": "🇲🇽 SATURDAY IN MEXICO CITY"
+   "id": "sun-checkin",
+   "text": "✈️ 18:55 Volaris return check-in opens (both) · Mon Y4 900 18:55 → GUA 20:49",
+   "category": "🇲🇽 SUNDAY IN MEXICO CITY"
   },
   {
-   "id": "lily-gift",
-   "text": "🎁 Lily's gift: if it isn't sorted yet, an e-gift card or delivery today still lands on the day",
-   "category": "🇲🇽 SATURDAY IN MEXICO CITY"
+   "id": "sun-sat",
+   "text": "🇬🇹 SAT traveller QR for the return, both of you (Entrada · Aéreo · Volaris · Y4900)",
+   "category": "🇲🇽 SUNDAY IN MEXICO CITY",
+   "type": "ref",
+   "url": "https://farm2.sat.gob.gt/declaDelViajeroGt-web/pages/public/declaracionJuradaDelViajero.html"
   },
   {
-   "id": "sat-tenampa",
-   "text": "🎺 19:00 Salón Tenampa, Plaza Garibaldi. Taxi there and back",
-   "category": "🇲🇽 SATURDAY IN MEXICO CITY"
-  },
-  {
-   "id": "sat-cold",
-   "text": "🧥 6–9°C and rain all day: jacket + umbrella",
-   "category": "🇲🇽 SATURDAY IN MEXICO CITY"
+   "id": "sun-ballet",
+   "text": "💃 20:00 doors, 20:30 Ballet Folklórico, Bellas Artes (Anfiteatro C 22–23; tickets in Wallet)",
+   "category": "🇲🇽 SUNDAY IN MEXICO CITY"
   },
   {
    "id": "gym-chest",
