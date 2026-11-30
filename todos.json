@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29",
- "updated": "2026-11-28 18:15 GT",
- "note": "Sunday in Mexico City: return check-in from 18:55, SAT QR, Ballet Folklórico at 20:30. Work waits in Trellis under 'Back Tue 1 Dec'.",
+ "date": "2026-11-30",
+ "updated": "2026-11-29 18:15 GT",
+ "note": "Monday: fly home. Check-out 11:00, at the airport ~15:55, Y4 900 18:55, MRO at La Aurora 21:00. Work resumes Tue 1 Dec (parked items return to Trellis TOMORROW).",
  "items": [
   {
    "id": "trellis",
@@ -11,21 +11,19 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "sun-checkin",
-   "text": "✈️ 18:55 Volaris return check-in opens (both) · Mon Y4 900 18:55 → GUA 20:49",
-   "category": "🇲🇽 SUNDAY IN MEXICO CITY"
+   "id": "mon-checkout",
+   "text": "🏨 11:00 check out of Hotel Parque México (ask them to hold the bags)",
+   "category": "✈️ MONDAY: HOME DAY"
   },
   {
-   "id": "sun-sat",
-   "text": "🇬🇹 SAT traveller QR for the return, both of you (Entrada · Aéreo · Volaris · Y4900)",
-   "category": "🇲🇽 SUNDAY IN MEXICO CITY",
-   "type": "ref",
-   "url": "https://farm2.sat.gob.gt/declaDelViajeroGt-web/pages/public/declaracionJuradaDelViajero.html"
+   "id": "mon-airport",
+   "text": "🚕 Leave Condesa ~15:00 → AICM T1 by ~15:55 (prepaid taxi)",
+   "category": "✈️ MONDAY: HOME DAY"
   },
   {
-   "id": "sun-ballet",
-   "text": "💃 20:00 doors, 20:30 Ballet Folklórico, Bellas Artes (Anfiteatro C 22–23; tickets in Wallet)",
-   "category": "🇲🇽 SUNDAY IN MEXICO CITY"
+   "id": "mon-flight",
+   "text": "✈️ 18:55 Y4 900 MEX → GUA 20:49 · MRO pickup at La Aurora 21:00",
+   "category": "✈️ MONDAY: HOME DAY"
   },
   {
    "id": "gym-chest",
