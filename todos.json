@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30",
- "updated": "2026-11-29 18:15 GT",
- "note": "Monday: fly home. Check-out 11:00, at the airport ~15:55, Y4 900 18:55, MRO at La Aurora 21:00. Work resumes Tue 1 Dec (parked items return to Trellis TOMORROW).",
+ "date": "2026-12-01",
+ "updated": "2026-11-30 18:25 GT",
+ "note": "Tuesday: back at work. Sonia 08:00, DEV lunch vs midterms at 12:00 (pick one), Embamex 16:00 with Julie. Strategia due Fri 4 Dec. Caldump: none since Fri 27.",
  "items": [
   {
    "id": "trellis",
@@ -9,21 +9,6 @@
    "category": "🔗 YOUR LIST",
    "type": "ref",
    "url": "https://henryboo.net/meftrellis/"
-  },
-  {
-   "id": "mon-checkout",
-   "text": "🏨 11:00 check out of Hotel Parque México (ask them to hold the bags)",
-   "category": "✈️ MONDAY: HOME DAY"
-  },
-  {
-   "id": "mon-airport",
-   "text": "🚕 Leave Condesa ~15:00 → AICM T1 by ~15:55 (prepaid taxi)",
-   "category": "✈️ MONDAY: HOME DAY"
-  },
-  {
-   "id": "mon-flight",
-   "text": "✈️ 18:55 Y4 900 MEX → GUA 20:49 · MRO pickup at La Aurora 21:00",
-   "category": "✈️ MONDAY: HOME DAY"
   },
   {
    "id": "gym-chest",
@@ -76,6 +61,123 @@
    "category": "🥗 DAILY HABITS (these do not advance the cycle)"
   },
   {
+   "id": "tue-sonia",
+   "text": "08:00 Sonia bilat (your office)",
+   "category": "🕘 TUESDAY 1 DEC: BACK AT WORK"
+  },
+  {
+   "id": "tue-oid",
+   "text": "08:30 OID26: Canada in Africa, financing (Teams, optional)",
+   "category": "🕘 TUESDAY 1 DEC: BACK AT WORK"
+  },
+  {
+   "id": "tue-lunch",
+   "text": "12:00 DEV year-end lunch ⚠️ clashes with 12:00 US-midterms session (Teams). Pick one.",
+   "category": "🕘 TUESDAY 1 DEC: BACK AT WORK"
+  },
+  {
+   "id": "tue-embamex",
+   "text": "16:00 Embamex: Rivera/Kahlo exhibition, you + Julie (RSVP sent)",
+   "category": "🕘 TUESDAY 1 DEC: BACK AT WORK"
+  },
+  {
+   "id": "tue-radio",
+   "text": "18:30 monthly radio test",
+   "category": "🕘 TUESDAY 1 DEC: BACK AT WORK"
+  },
+  {
+   "id": "strategia",
+   "text": "🔴 Strategia HOM Overview 2027-28: review Olivier's draft (track changes) by Fri 4 Dec",
+   "category": "📊 THE WORK WEEK"
+  },
+  {
+   "id": "due-ssc",
+   "text": "🪪 Send Brandon Olvera (CSDP Mexico) the details to CREATE your SSC position (00432953 does not exist yet)",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-iom",
+   "text": "📋 Erica's IOM Huehue monitoring report: discuss with Azu",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-root",
+   "text": "🌱 Root Capital (Leonor): reply with GAC / FinDev intros, if Karen or Sonia haven't",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-karen",
+   "text": "💬 Karen: OHCHR amendment money + the OIKOS(?) contract next steps",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-lily",
+   "text": "🎓 Write to the FSD people: confirm Lily's enrolment is registered + travel allowance effect",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-remit",
+   "text": "📄 Remittances brief from the 2 source documents (Orson drafts on your word)",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-bus",
+   "text": "🚌 Jennifer's bus ticket: find her dates email, compare bus/train, confirm, buy",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "due-claro",
+   "text": "💳 PAY Claro Hogar Q339.13 (client 431-1353), due Wed 9 Dec",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)",
+   "type": "ref",
+   "url": "https://gt.mipagoclaro.com/"
+  },
+  {
+   "id": "due-ot",
+   "text": "⏱ Overtime: NOVEMBER (~22.25 h) is now fileable. And: did Sept 4.5 h + Oct 3.5 h actually go in?",
+   "category": "⏰ DUE BACK TODAY (parked over the trip)"
+  },
+  {
+   "id": "cor-courses",
+   "text": "🎓 Five COR courses for acting HoM (250, 451, 152, 254, 253); INC122/123 retire 17 Nov",
+   "category": "📊 THE WORK WEEK"
+  },
+  {
+   "id": "care-reply",
+   "text": "🤝 CARE Canada reply (waiting on Kimberley + Sonia); Orson asks Fri",
+   "category": "📊 THE WORK WEEK"
+  },
+  {
+   "id": "g13",
+   "text": "🏛 G13 matrix, Ministerio Público column. All eighteen Canadian rows blank. The Fiscal General is four months into the job.",
+   "category": "📊 THE WORK WEEK"
+  },
+  {
+   "id": "choc-gift",
+   "text": "🍫 Ask Susana and Reisy which chocolate they bought you: simple Christmas gifts to carry",
+   "category": "📊 THE WORK WEEK"
+  },
+  {
+   "id": "wfp-yes",
+   "text": "💧 Water For People: say yes and Orson drafts the polite Spanish \"no water programming, happy to meet\" reply",
+   "category": "🦻 THIS WEEK"
+  },
+  {
+   "id": "hearing",
+   "text": "🦻 DINTELEC. A medical statement that the aids were for you: patient, practitioner, medical need. Not another invoice copy. Say the word and I will draft it.",
+   "category": "🦻 THIS WEEK"
+  },
+  {
+   "id": "mros",
+   "text": "🔧 THREE MROs left: office electricity · office bathroom · the broken bed.",
+   "category": "🦻 THIS WEEK"
+  },
+  {
+   "id": "asasapne",
+   "text": "☕ Decide the reply to ASASAPNE's premises request",
+   "category": "🦻 THIS WEEK"
+  },
+  {
    "id": "qw-dintelec",
    "text": "🦻 WhatsApp DINTELEC for the hearing-test record (v3 draft in your messages)",
    "category": "🍒 QUICK WINS (snowball: small first, for momentum)"
@@ -89,26 +191,6 @@
    "id": "qw-diana",
    "text": "💲 Send Diana the store list for the price survey (no PriceSmart, no delivery apps)",
    "category": "🍒 QUICK WINS (snowball: small first, for momentum)"
-  },
-  {
-   "id": "pre-macos",
-   "text": "🔐 Closet Mac: switch off automatic macOS updates (no updates while you're away).",
-   "category": "🍁 LEFT OVER FROM THE TRIP"
-  },
-  {
-   "id": "ont-cams",
-   "text": "📷 Sensors + cameras in the drawer: decide a plan",
-   "category": "🍁 ONTARIO, FROM A DISTANCE"
-  },
-  {
-   "id": "ont-roofer",
-   "text": "🏠 Roofer for Julie, if not booked",
-   "category": "🍁 ONTARIO, FROM A DISTANCE"
-  },
-  {
-   "id": "ont-licence",
-   "text": "🪪 Ontario driver's licence + health card address change: next trip (in person)",
-   "category": "🍁 ONTARIO, FROM A DISTANCE"
   },
   {
    "id": "hangers",
@@ -148,64 +230,39 @@
    "category": "🏠 THE NEW FLAT"
   },
   {
-   "id": "claro-dec",
-   "text": "🌐 Claro home fibre: Dec bill due Wed 9 Dec (not received yet). Forward the welcome email/account number when it comes",
-   "category": "🦻 THIS WEEK"
+   "id": "xmas-pin",
+   "text": "🐈 Pack Lily's Schrödinger's cat pin for the Fri 11 Dec flight",
+   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)"
   },
   {
-   "id": "wfp-yes",
-   "text": "💧 Water For People: say yes and Orson drafts the polite Spanish \"no water programming, happy to meet\" reply",
-   "category": "🦻 THIS WEEK"
+   "id": "xmas-lounge",
+   "text": "🛋 Send Orson Julie's AC booking (B3W2UJ): points upgrade vs lounge pass for 5 Jan",
+   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)"
   },
   {
-   "id": "hearing",
-   "text": "🦻 DINTELEC. A medical statement that the aids were for you: patient, practitioner, medical need. Not another invoice copy. Say the word and I will draft it.",
-   "category": "🦻 THIS WEEK"
+   "id": "ont-cams",
+   "text": "📷 Sensors + cameras in the drawer: decide a plan",
+   "category": "🍁 ONTARIO, FROM A DISTANCE"
   },
   {
-   "id": "mros",
-   "text": "🔧 THREE MROs left: office electricity · office bathroom · the broken bed.",
-   "category": "🦻 THIS WEEK"
+   "id": "ont-roofer",
+   "text": "🏠 Roofer for Julie, if not booked",
+   "category": "🍁 ONTARIO, FROM A DISTANCE"
   },
   {
-   "id": "strategia",
-   "text": "🔴 Strategia HOM Overview 2027-28: review Olivier's draft (track changes) by Fri 4 Dec",
-   "category": "📊 THE WORK WEEK"
+   "id": "ont-licence",
+   "text": "🪪 Ontario driver's licence + health card address change: next trip (in person)",
+   "category": "🍁 ONTARIO, FROM A DISTANCE"
   },
   {
-   "id": "cor-courses",
-   "text": "🎓 Five COR courses for acting HoM (250, 451, 152, 254, 253); INC122/123 retire 17 Nov",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "care-reply",
-   "text": "🤝 CARE Canada reply (waiting on Kimberley + Sonia); Orson asks Fri",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "g13",
-   "text": "🏛 G13 matrix, Ministerio Público column. All eighteen Canadian rows blank. The Fiscal General is four months into the job.",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "choc-gift",
-   "text": "🍫 Ask Susana and Reisy which chocolate they bought you: simple Christmas gifts to carry",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "ot-trip",
-   "text": "⏱ Overtime: SEPT 4.5 h + OCT 3.5 h ready to file (lines in Trellis). NOV 22.25 h after the 30th; screenshot the 10 Nov WhatsApp approval.",
-   "category": "🦻 THIS WEEK"
-  },
-  {
-   "id": "asasapne",
-   "text": "☕ Decide the reply to ASASAPNE's premises request",
-   "category": "🦻 THIS WEEK"
-  },
-  {
-   "id": "afternoon-task",
-   "text": "🤖 Pause/delete the stray 'Afternoon briefing' scheduled task (Claude Desktop on the closet Mac → Scheduled). Or say yes and I will.",
+   "id": "drive-fix",
+   "text": "💾 Restart Drive for desktop: 141 restored attachment folders still stuck",
    "category": "🛠 TECH"
+  },
+  {
+   "id": "pre-macos",
+   "text": "🔐 Closet Mac: switch off automatic macOS updates (no updates while you're away).",
+   "category": "🍁 LEFT OVER FROM THE TRIP"
   },
   {
    "id": "github",
