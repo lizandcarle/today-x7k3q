@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02",
- "updated": "2026-12-01 18:12 GT",
- "note": "Wednesday: Sally bilat 10:00 (two chores for her), Reef Fund call 11:30, LSSO sign-off is urgent. Strategia due Fri; you see it Thursday.",
+ "date": "2026-12-03",
+ "updated": "2026-12-02 18:20 GT",
+ "note": "Thursday: Secure Zone cleaning at 07:30 first thing. Hand Sally her Q1,000. Look at the Strategia draft today (due Fri).",
  "items": [
   {
    "id": "trellis",
@@ -61,63 +61,53 @@
    "category": "🥗 DAILY HABITS (these do not advance the cycle)"
   },
   {
-   "id": "wed-oid1",
-   "text": "09:00 OID26: China policy (Teams, optional)",
-   "category": "🕘 WEDNESDAY 2 DEC"
+   "id": "thu-clean",
+   "category": "🕘 THURSDAY 3 DEC",
+   "text": "🧹 07:30 Supervise the Secure Zone cleaning (your December slot)"
   },
   {
-   "id": "wed-sally",
-   "text": "10:00 Sally bilat",
-   "category": "🕘 WEDNESDAY 2 DEC"
+   "id": "thu-oceans",
+   "category": "🕘 THURSDAY 3 DEC",
+   "text": "08:30 OID26: Oceans as strategic advantage (Teams, optional)"
   },
   {
-   "id": "wed-oid2",
-   "text": "11:00 OID26: Europe history (Teams, optional)",
-   "category": "🕘 WEDNESDAY 2 DEC"
+   "id": "thu-dev",
+   "category": "🕘 THURSDAY 3 DEC",
+   "text": "09:00 DEV team (Teams). SEGEPLAN is cancelled"
   },
   {
-   "id": "wed-reef",
-   "text": "11:30 GAC–Mesoamerican Reef Fund call (Teams)",
-   "category": "🕘 WEDNESDAY 2 DEC"
+   "id": "thu-realism",
+   "category": "🕘 THURSDAY 3 DEC",
+   "text": "11:00 OID26: values-based realism (Teams, optional)"
   },
   {
-   "id": "wed-oid3",
-   "text": "13:30 OID26: economic resilience (Teams, optional)",
-   "category": "🕘 WEDNESDAY 2 DEC"
+   "id": "thu-ndb",
+   "category": "🕘 THURSDAY 3 DEC",
+   "text": "12:30 NDB / Mission IA management meeting (Teams)"
   },
   {
-   "id": "do-lsso",
-   "text": "🔏 #urgent Sign off on the LSSO at the C6 machine (Olivier asked you + Ricardo)",
-   "category": "⏰ TOMORROW'S CHORES"
+   "id": "thu-poly",
+   "category": "🕘 THURSDAY 3 DEC",
+   "text": "13:00 OID26: polycrisis (Teams, optional)"
   },
   {
-   "id": "do-sally-fr",
-   "text": "✉️ Sally: reply to the French Embassy Human Rights Prize invite (Thu 10, 14:30): probably no",
-   "category": "⏰ TOMORROW'S CHORES"
+   "id": "do-sally-cash",
+   "category": "⏰ TOMORROW'S CHORES",
+   "text": "💵 Hand Sally her Q1,000 reimbursement"
   },
   {
-   "id": "do-sally-seg",
-   "text": "❌ Sally: cancel your Thu 3 SEGEPLAN 09:00",
-   "category": "⏰ TOMORROW'S CHORES"
+   "id": "do-strategia",
+   "category": "⏰ TOMORROW'S CHORES",
+   "text": "🔴 Read Olivier's Strategia draft today; track changes due Fri 4 Dec"
   },
   {
-   "id": "do-claro",
-   "text": "💳 PAY Claro Hogar Q339.13 in person at the mall (15 min from the office), due Wed 9 Dec",
-   "category": "⏰ TOMORROW'S CHORES"
-  },
-  {
-   "id": "do-lily",
-   "text": "🎓 Write to the FSD people: confirm Lily's enrolment is on file",
-   "category": "⏰ TOMORROW'S CHORES"
+   "id": "do-jenn",
+   "category": "⏰ TOMORROW'S CHORES",
+   "text": "🚌 Jenn's bus ticket: waiting on her to confirm, then buy"
   },
   {
    "id": "do-ot",
    "text": "⏱ Overtime: file Sept, Oct, Nov in Compensation Gateway (steps in Trellis › AT WORK)",
-   "category": "⏰ TOMORROW'S CHORES"
-  },
-  {
-   "id": "do-upload",
-   "text": "🌿 Upload Trellis update 5 (⏏ log-out + tag arrow keys), file in your iMessages",
    "category": "⏰ TOMORROW'S CHORES"
   },
   {
@@ -223,9 +213,14 @@
    "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)"
   },
   {
-   "id": "xmas-lounge",
-   "text": "🛋 Send Orson Julie's AC booking (B3W2UJ): points upgrade vs lounge pass for 5 Jan",
-   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)"
+   "id": "xmas-julie-up",
+   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)",
+   "text": "🛋 Julie's Aeroplan points upgrade on AC1300 (5 Jan) for the lounge; and the DragonPass expiry dates?"
+  },
+  {
+   "id": "xmas-passport",
+   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)",
+   "text": "🛂 Wed 9 Dec: print the passport renewal paperwork before the flight"
   },
   {
    "id": "ont-cams",
