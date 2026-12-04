@@ -1,7 +1,7 @@
 {
- "date": "2026-12-03",
- "updated": "2026-12-02 18:20 GT",
- "note": "Thursday: Secure Zone cleaning at 07:30 first thing. Hand Sally her Q1,000. Look at the Strategia draft today (due Fri).",
+ "date": "2026-12-04",
+ "updated": "2026-12-03 18:15 GT",
+ "note": "Friday: Strategia track changes are due. Day 1 workout still waiting its turn.",
  "items": [
   {
    "id": "trellis",
@@ -61,196 +61,29 @@
    "category": "🥗 DAILY HABITS (these do not advance the cycle)"
   },
   {
-   "id": "thu-clean",
-   "category": "🕘 THURSDAY 3 DEC",
-   "text": "🧹 07:30 Supervise the Secure Zone cleaning (your December slot)"
+   "id": "fri-strategia",
+   "category": "⏰ FRIDAY 4 DEC",
+   "text": "🔴 Strategia: track changes on Olivier's draft, due today"
   },
   {
-   "id": "thu-oceans",
-   "category": "🕘 THURSDAY 3 DEC",
-   "text": "08:30 OID26: Oceans as strategic advantage (Teams, optional)"
+   "id": "fri-fsd",
+   "category": "⏰ FRIDAY 4 DEC",
+   "text": "💰 FSD 50: look up how much each of you was advanced"
   },
   {
-   "id": "thu-dev",
-   "category": "🕘 THURSDAY 3 DEC",
-   "text": "09:00 DEV team (Teams). SEGEPLAN is cancelled"
+   "id": "fri-maxime",
+   "category": "⏰ FRIDAY 4 DEC",
+   "text": "☕ Say hello to Maxime"
   },
   {
-   "id": "thu-realism",
-   "category": "🕘 THURSDAY 3 DEC",
-   "text": "11:00 OID26: values-based realism (Teams, optional)"
+   "id": "fri-viture",
+   "category": "🏠 HOME",
+   "text": "VITURE claim: search Gmail for 'viture' to see where it stands"
   },
   {
-   "id": "thu-ndb",
-   "category": "🕘 THURSDAY 3 DEC",
-   "text": "12:30 NDB / Mission IA management meeting (Teams)"
-  },
-  {
-   "id": "thu-poly",
-   "category": "🕘 THURSDAY 3 DEC",
-   "text": "13:00 OID26: polycrisis (Teams, optional)"
-  },
-  {
-   "id": "do-sally-cash",
-   "category": "⏰ TOMORROW'S CHORES",
-   "text": "💵 Hand Sally her Q1,000 reimbursement"
-  },
-  {
-   "id": "do-strategia",
-   "category": "⏰ TOMORROW'S CHORES",
-   "text": "🔴 Read Olivier's Strategia draft today; track changes due Fri 4 Dec"
-  },
-  {
-   "id": "do-jenn",
-   "category": "⏰ TOMORROW'S CHORES",
-   "text": "🚌 Jenn's bus ticket: waiting on her to confirm, then buy"
-  },
-  {
-   "id": "do-ot",
-   "text": "⏱ Overtime: file Sept, Oct, Nov in Compensation Gateway (steps in Trellis › AT WORK)",
-   "category": "⏰ TOMORROW'S CHORES"
-  },
-  {
-   "id": "strategia",
-   "text": "🔴 Strategia HOM Overview 2027-28: review Olivier's draft (track changes) by Fri 4 Dec",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "cor-courses",
-   "text": "🎓 Five COR courses for acting HoM (250, 451, 152, 254, 253); INC122/123 retire 17 Nov",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "care-reply",
-   "text": "🤝 CARE Canada reply (waiting on Kimberley + Sonia); Orson asks Fri",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "g13",
-   "text": "🏛 G13 matrix, Ministerio Público column. All eighteen Canadian rows blank. The Fiscal General is four months into the job.",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "choc-gift",
-   "text": "🍫 Ask Susana and Reisy which chocolate they bought you: simple Christmas gifts to carry",
-   "category": "📊 THE WORK WEEK"
-  },
-  {
-   "id": "wfp-yes",
-   "text": "💧 Water For People: say yes and Orson drafts the polite Spanish \"no water programming, happy to meet\" reply",
-   "category": "🦻 THIS WEEK"
-  },
-  {
-   "id": "hearing",
-   "text": "🦻 DINTELEC. A medical statement that the aids were for you: patient, practitioner, medical need. Not another invoice copy. Say the word and I will draft it.",
-   "category": "🦻 THIS WEEK"
-  },
-  {
-   "id": "mros",
-   "text": "🔧 THREE MROs left: office electricity · office bathroom · the broken bed.",
-   "category": "🦻 THIS WEEK"
-  },
-  {
-   "id": "asasapne",
-   "text": "☕ Decide the reply to ASASAPNE's premises request",
-   "category": "🦻 THIS WEEK"
-  },
-  {
-   "id": "qw-dintelec",
-   "text": "🦻 WhatsApp DINTELEC for the hearing-test record (v3 draft in your messages)",
-   "category": "🍒 QUICK WINS (snowball: small first, for momentum)"
-  },
-  {
-   "id": "qw-viture",
-   "text": "🥽 VITURE: the glasses aren't in GT. Email VITURE support (happycustomer@viture.us) about the return before the window closes. I don't have their last reply on file, so check it for the deadline.",
-   "category": "🍒 QUICK WINS (snowball: small first, for momentum)"
-  },
-  {
-   "id": "qw-diana",
-   "text": "💲 Send Diana the store list for the price survey (no PriceSmart, no delivery apps)",
-   "category": "🍒 QUICK WINS (snowball: small first, for momentum)"
-  },
-  {
-   "id": "hangers",
-   "text": "🛒 Buy a bunch of picture hangers / fasteners.",
-   "category": "🏠 THE NEW FLAT"
-  },
-  {
-   "id": "arcade-cable",
-   "text": "🕹 Audio cable with volume slider for the Pac-Man Arcade1Up",
-   "category": "🏠 THE NEW FLAT"
-  },
-  {
-   "id": "shop-sev-vest",
-   "text": "🛒 SCOTTeVEST vest (new)",
-   "category": "🏠 THE NEW FLAT"
-  },
-  {
-   "id": "shop-sev-shirt",
-   "text": "🛒 SCOTTeVEST shirt (new)",
-   "category": "🏠 THE NEW FLAT"
-  },
-  {
-   "id": "choc",
-   "text": "🖼 Francisco Choc messaged on WhatsApp; waiting for his reply.",
-   "category": "🏠 THE NEW FLAT",
-   "type": "ref",
-   "url": "https://wa.me/50231530761"
-  },
-  {
-   "id": "ups",
-   "text": "🔌 UPS bought. When it arrives: lamp test the sockets, put all three devices on the battery-backed side.",
-   "category": "🏠 THE NEW FLAT"
-  },
-  {
-   "id": "lamp",
-   "text": "🛋 Bedside lamp · 🔌 two cables · 🧾 store credit (print the email first)",
-   "category": "🏠 THE NEW FLAT"
-  },
-  {
-   "id": "xmas-pin",
-   "text": "🐈 Pack Lily's Schrödinger's cat pin for the Fri 11 Dec flight",
-   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)"
-  },
-  {
-   "id": "xmas-julie-up",
-   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)",
-   "text": "🛋 Julie's Aeroplan points upgrade on AC1300 (5 Jan) for the lounge; and the DragonPass expiry dates?"
-  },
-  {
-   "id": "xmas-passport",
-   "category": "🎄 CHRISTMAS TRIP (Fri 11 Dec)",
-   "text": "🛂 Wed 9 Dec: print the passport renewal paperwork before the flight"
-  },
-  {
-   "id": "ont-cams",
-   "text": "📷 Sensors + cameras in the drawer: decide a plan",
-   "category": "🍁 ONTARIO, FROM A DISTANCE"
-  },
-  {
-   "id": "ont-roofer",
-   "text": "🏠 Roofer for Julie, if not booked",
-   "category": "🍁 ONTARIO, FROM A DISTANCE"
-  },
-  {
-   "id": "ont-licence",
-   "text": "🪪 Ontario driver's licence + health card address change: next trip (in person)",
-   "category": "🍁 ONTARIO, FROM A DISTANCE"
-  },
-  {
-   "id": "drive-fix",
-   "text": "💾 Restart Drive for desktop: 141 restored attachment folders still stuck",
-   "category": "🛠 TECH"
-  },
-  {
-   "id": "pre-macos",
-   "text": "🔐 Closet Mac: switch off automatic macOS updates (no updates while you're away).",
-   "category": "🍁 LEFT OVER FROM THE TRIP"
-  },
-  {
-   "id": "github",
-   "text": "🔑 The GitHub token. Five minutes, unblocks both memorial items.",
-   "category": "🛠 TECH"
+   "id": "fri-resilience",
+   "category": "🔧 TECH",
+   "text": "🛟 Orson resilience plan before the Canada trip (fly Fri 11)"
   }
  ]
 }
