@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05",
- "updated": "2026-12-04 18:22 GT",
- "note": "Saturday: Julie's last weekend before she flies Tuesday. Argentina tickets are the one with a clock on them.",
+ "date": "2026-12-06",
+ "updated": "2026-12-05 18:20 GT",
+ "note": "Sunday: Julie flies Tuesday, so the Argentina tickets are still the one with a clock on them.",
  "items": [
   {
    "id": "trellis",
@@ -61,29 +61,59 @@
    "category": "🥗 DAILY HABITS (these do not advance the cycle)"
   },
   {
-   "id": "sat-argentina",
-   "category": "🏠 SATURDAY 5 DEC",
-   "text": "✈️ Argentina tickets with Julie, before she flies Tuesday"
+   "id": "sun-argentina",
+   "category": "🏠 SUNDAY 6 DEC",
+   "text": "✈️ Argentina tickets with Julie: last weekend before she flies Tuesday"
   },
   {
-   "id": "sat-packing",
-   "category": "🏠 SATURDAY 5 DEC",
+   "id": "sun-packing",
+   "category": "🏠 SUNDAY 6 DEC",
    "text": "🧳 Start the Canada packing list (you fly Fri 11)"
   },
   {
-   "id": "sat-pacaya",
-   "category": "🏠 SATURDAY 5 DEC",
+   "id": "sun-glue",
+   "category": "🏠 SUNDAY 6 DEC",
+   "text": "Superglue Lily's Christmas present"
+  },
+  {
+   "id": "sun-mexdeco",
+   "category": "🏠 SUNDAY 6 DEC",
+   "text": "Hang the Mexican decoration"
+  },
+  {
+   "id": "sun-simplii",
+   "category": "🏠 SUNDAY 6 DEC",
+   "text": "Activate the Simplii card"
+  },
+  {
+   "id": "sun-lucha",
+   "category": "🏠 SUNDAY 6 DEC",
+   "text": "Scan the lucha libre poster handout"
+  },
+  {
+   "id": "sun-pacaya",
+   "category": "🏠 SUNDAY 6 DEC",
    "text": "📸 Find the Pacaya photo of you and Julie"
   },
   {
-   "id": "sat-viture",
-   "category": "🏠 SATURDAY 5 DEC",
+   "id": "sun-viture",
+   "category": "🏠 SUNDAY 6 DEC",
    "text": "VITURE claim: search Gmail for 'viture'"
   },
   {
-   "id": "sat-resilience",
+   "id": "sun-outlet",
    "category": "🔧 TECH",
-   "text": "🛟 Orson resilience plan, ten minutes before the trip"
+   "text": "Living-room remote outlets back on Wi-Fi"
+  },
+  {
+   "id": "sun-atari",
+   "category": "🔧 TECH",
+   "text": "Atari handheld: firmware + games"
+  },
+  {
+   "id": "sun-resilience",
+   "category": "🔧 TECH",
+   "text": "🛟 Orson resilience plan, before the trip"
   }
  ]
 }
