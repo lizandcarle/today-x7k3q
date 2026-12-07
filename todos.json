@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06",
- "updated": "2026-12-05 18:20 GT",
- "note": "Sunday: Julie flies Tuesday, so the Argentina tickets are still the one with a clock on them.",
+ "date": "2026-12-07",
+ "updated": "2026-12-06 18:22 GT",
+ "note": "Monday: last full week before Canada. Sonia and the GCC first; the closet Macs need ten minutes of your hands before Friday.",
  "items": [
   {
    "id": "trellis",
@@ -61,59 +61,44 @@
    "category": "🥗 DAILY HABITS (these do not advance the cycle)"
   },
   {
-   "id": "sun-argentina",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "✈️ Argentina tickets with Julie: last weekend before she flies Tuesday"
+   "id": "mon-azu",
+   "category": "💼 MONDAY 7 DEC",
+   "text": "10:00 Azucena bilat"
   },
   {
-   "id": "sun-packing",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "🧳 Start the Canada packing list (you fly Fri 11)"
+   "id": "mon-sonia",
+   "category": "💼 MONDAY 7 DEC",
+   "text": "Ask Sonia to cover the GCC on Thu 10"
   },
   {
-   "id": "sun-glue",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "Superglue Lily's Christmas present"
+   "id": "mon-gcc",
+   "category": "💼 MONDAY 7 DEC",
+   "text": "GCC agenda arrived? If not, nudge Andrea González (UNDP)"
   },
   {
-   "id": "sun-mexdeco",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "Hang the Mexican decoration"
+   "id": "mon-pass",
+   "category": "💼 MONDAY 7 DEC",
+   "text": "🛂 Passports: renewal route + print Lily's form and photo specs"
   },
   {
-   "id": "sun-simplii",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "Activate the Simplii card"
+   "id": "mon-fsd",
+   "category": "💼 MONDAY 7 DEC",
+   "text": "Find the FSD (or email) where the advance was specified"
   },
   {
-   "id": "sun-lucha",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "Scan the lucha libre poster handout"
+   "id": "mon-water",
+   "category": "🏠 HOME",
+   "text": "🌙 Water bottles out for replenishment (tonight)"
   },
   {
-   "id": "sun-pacaya",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "📸 Find the Pacaya photo of you and Julie"
+   "id": "mon-pack",
+   "category": "🏠 HOME",
+   "text": "🧳 Canada packing list (you fly Fri)"
   },
   {
-   "id": "sun-viture",
-   "category": "🏠 SUNDAY 6 DEC",
-   "text": "VITURE claim: search Gmail for 'viture'"
-  },
-  {
-   "id": "sun-outlet",
+   "id": "mon-crd",
    "category": "🔧 TECH",
-   "text": "Living-room remote outlets back on Wi-Fi"
-  },
-  {
-   "id": "sun-atari",
-   "category": "🔧 TECH",
-   "text": "Atari handheld: firmware + games"
-  },
-  {
-   "id": "sun-resilience",
-   "category": "🔧 TECH",
-   "text": "🛟 Orson resilience plan, before the trip"
+   "text": "🛟 Chrome Remote Desktop on both closet Macs, test on cellular"
   }
  ]
 }
