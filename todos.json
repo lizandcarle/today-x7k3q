@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
- "updated": "2026-12-06 18:22 GT",
- "note": "Monday: last full week before Canada. Sonia and the GCC first; the closet Macs need ten minutes of your hands before Friday.",
+ "date": "2026-12-08",
+ "updated": "2026-12-07 18:15 GT",
+ "note": "Tuesday: Julie flies at 10:30, the flat gets quieter. One tap for the calendar dump, then Sonia at 08:00.",
  "items": [
   {
    "id": "trellis",
@@ -9,6 +9,11 @@
    "category": "🔗 YOUR LIST",
    "type": "ref",
    "url": "https://henryboo.net/meftrellis/"
+  },
+  {
+   "id": "caldump",
+   "text": "📅 Send the work-calendar dump (none since Thu 3 Dec)",
+   "category": "🔴 FIRST"
   },
   {
    "id": "gym-chest",
@@ -47,58 +52,68 @@
   },
   {
    "id": "ex-diet",
-   "text": "Diet: 1,234 cal / 110g protein",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
+   "text": "Diet: 1,234 cal / 110g protein"
   },
   {
    "id": "ex-vitamin",
-   "text": "Multivitamin",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
+   "text": "Multivitamin"
   },
   {
    "id": "food-log",
-   "text": "🍽 Dictate meals to Orson; running total comes back",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
+   "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "mon-azu",
-   "category": "💼 MONDAY 7 DEC",
-   "text": "10:00 Azucena bilat"
+   "id": "tue-julie",
+   "category": "💼 TUESDAY 8 DEC",
+   "text": "✈️ Julie flies AC1301 10:30 (MRO booked)"
   },
   {
-   "id": "mon-sonia",
-   "category": "💼 MONDAY 7 DEC",
-   "text": "Ask Sonia to cover the GCC on Thu 10"
+   "id": "tue-sonia",
+   "category": "💼 TUESDAY 8 DEC",
+   "text": "08:00 Sonia bilat"
   },
   {
-   "id": "mon-gcc",
-   "category": "💼 MONDAY 7 DEC",
-   "text": "GCC agenda arrived? If not, nudge Andrea González (UNDP)"
-  },
-  {
-   "id": "mon-pass",
-   "category": "💼 MONDAY 7 DEC",
-   "text": "🛂 Passports: renewal route + print Lily's form and photo specs"
-  },
-  {
-   "id": "mon-fsd",
-   "category": "💼 MONDAY 7 DEC",
+   "id": "tue-fsd",
+   "category": "💼 TUESDAY 8 DEC",
    "text": "Find the FSD (or email) where the advance was specified"
   },
   {
-   "id": "mon-water",
-   "category": "🏠 HOME",
-   "text": "🌙 Water bottles out for replenishment (tonight)"
+   "id": "tue-root",
+   "category": "💼 TUESDAY 8 DEC",
+   "text": "Root Capital (Leonor): reply if Karen or Sonia haven't"
   },
   {
-   "id": "mon-pack",
-   "category": "🏠 HOME",
-   "text": "🧳 Canada packing list (you fly Fri)"
+   "id": "tue-tc",
+   "category": "💼 TUESDAY 8 DEC",
+   "text": "Toronto Centre call Thu 10: anything heard from Richard Loat?"
   },
   {
-   "id": "mon-crd",
+   "id": "tue-qr",
+   "category": "🏠 HOME",
+   "text": "📲 Julie's SAT traveller QR, before she leaves"
+  },
+  {
+   "id": "tue-water",
+   "category": "🏠 HOME",
+   "text": "🌙 Water bottles collected this morning?"
+  },
+  {
+   "id": "tue-mac",
+   "category": "🏠 HOME",
+   "text": "Sort the MacBook desktop"
+  },
+  {
+   "id": "tue-pack",
+   "category": "🏠 HOME",
+   "text": "🧳 Canada packing (you fly Fri)"
+  },
+  {
+   "id": "tue-crd",
    "category": "🔧 TECH",
-   "text": "🛟 Chrome Remote Desktop on both closet Macs, test on cellular"
+   "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door (TeamViewer or RustDesk)"
   }
  ]
 }
