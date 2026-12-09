@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08",
- "updated": "2026-12-07 18:15 GT",
- "note": "Tuesday: Julie flies at 10:30, the flat gets quieter. One tap for the calendar dump, then Sonia at 08:00.",
+ "date": "2026-12-09",
+ "updated": "2026-12-08 18:25 GT",
+ "note": "Wednesday: three meetings and a luncheon. Calendar dump first, it has been five days.",
  "items": [
   {
    "id": "trellis",
@@ -13,6 +13,11 @@
   {
    "id": "caldump",
    "text": "📅 Send the work-calendar dump (none since Thu 3 Dec)",
+   "category": "🔴 FIRST"
+  },
+  {
+   "id": "tfsa",
+   "text": "💰 Top up the TFSA and RRSP (flagged urgent Monday)",
    "category": "🔴 FIRST"
   },
   {
@@ -66,54 +71,79 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "tue-julie",
-   "category": "💼 TUESDAY 8 DEC",
-   "text": "✈️ Julie flies AC1301 10:30 (MRO booked)"
+   "id": "wed-ai",
+   "text": "08:00 AI Talks",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-sonia",
-   "category": "💼 TUESDAY 8 DEC",
-   "text": "08:00 Sonia bilat"
+   "id": "wed-dev",
+   "text": "09:30 Dev team meeting",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-fsd",
-   "category": "💼 TUESDAY 8 DEC",
-   "text": "Find the FSD (or email) where the advance was specified"
+   "id": "wed-lunch",
+   "text": "12:30 Year-end luncheon",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-root",
-   "category": "💼 TUESDAY 8 DEC",
-   "text": "Root Capital (Leonor): reply if Karen or Sonia haven't"
+   "id": "wed-strat",
+   "text": "Flag Strategia to Azu for the Wed 16 all-staff session",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-tc",
-   "category": "💼 TUESDAY 8 DEC",
-   "text": "Toronto Centre call Thu 10: anything heard from Richard Loat?"
+   "id": "wed-azu",
+   "text": "Ask the team for suggestions for Azu at the Wed 16 session",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-qr",
-   "category": "🏠 HOME",
-   "text": "📲 Julie's SAT traveller QR, before she leaves"
+   "id": "wed-nexus",
+   "text": "Nexus+ (DID) call Thu 10: any replies?",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-water",
-   "category": "🏠 HOME",
-   "text": "🌙 Water bottles collected this morning?"
+   "id": "wed-fsd",
+   "text": "FSD 50: figure out last year's amount, then file the reconciliation",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-mac",
-   "category": "🏠 HOME",
-   "text": "Sort the MacBook desktop"
+   "id": "wed-charge",
+   "text": "Chargé courses: bring them up (COR250 · 451 · 152 · 254 · 253)",
+   "category": "💼 WEDNESDAY 9 DEC"
   },
   {
-   "id": "tue-pack",
-   "category": "🏠 HOME",
-   "text": "🧳 Canada packing (you fly Fri)"
+   "id": "wed-pp",
+   "text": "🛂 Print the passport renewal paperwork (all three)",
+   "category": "🏠 HOME"
   },
   {
-   "id": "tue-crd",
-   "category": "🔧 TECH",
-   "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door (TeamViewer or RustDesk)"
+   "id": "wed-eric",
+   "text": "🔧 Note to Eric: the wall in the middle room (before Friday)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-joy",
+   "text": "🕹 Look up USB 4-way joysticks to ship to 1080",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-pack",
+   "text": "🧳 Canada packing (you fly Fri 15:40)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-mac",
+   "text": "Sort the MacBook desktop",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-crd",
+   "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door",
+   "category": "🔧 TECH"
+  },
+  {
+   "id": "wed-swift",
+   "text": "📊 Install SwiftBar for the ChatGPT gauge (3 steps, in Drive)",
+   "category": "🔧 TECH"
   }
  ]
 }
