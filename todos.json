@@ -1,7 +1,7 @@
 {
- "date": "2026-12-09",
- "updated": "2026-12-08 18:25 GT",
- "note": "Wednesday: three meetings and a luncheon. Calendar dump first, it has been five days.",
+ "date": "2026-12-10",
+ "updated": "2026-12-09 18:11",
+ "note": "Thursday: last full day before Canada. Passports and packing are the real deadline.",
  "items": [
   {
    "id": "trellis",
@@ -11,13 +11,13 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "caldump",
-   "text": "📅 Send the work-calendar dump (none since Thu 3 Dec)",
+   "id": "tfsa",
+   "text": "💰 Top up the TFSA and RRSP (urgent since Monday)",
    "category": "🔴 FIRST"
   },
   {
-   "id": "tfsa",
-   "text": "💰 Top up the TFSA and RRSP (flagged urgent Monday)",
+   "id": "pp",
+   "text": "🛂 Verify / print the passport renewal paperwork (all three) before Friday's flight",
    "category": "🔴 FIRST"
   },
   {
@@ -71,72 +71,64 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "wed-ai",
-   "text": "08:00 AI Talks",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-gcc",
+   "text": "09:00 GCC at AECID (Sonia covering)",
+   "category": "💼 THURSDAY 10 DEC"
   },
   {
-   "id": "wed-dev",
-   "text": "09:30 Dev team meeting",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-tc",
+   "text": "10:00 Toronto Centre intro (with Jennifer, Teams)",
+   "category": "💼 THURSDAY 10 DEC"
   },
   {
-   "id": "wed-lunch",
-   "text": "12:30 Year-end luncheon",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-ndb",
+   "text": "12:30 NDB / Mission IA management (Teams)",
+   "category": "💼 THURSDAY 10 DEC"
   },
   {
-   "id": "wed-strat",
-   "text": "Flag Strategia to Azu for the Wed 16 all-staff session",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-did",
+   "text": "Ask to move the DID (Nexus+) call to January (case + line to DID ready)",
+   "category": "💼 THURSDAY 10 DEC",
+   "url": "https://docs.google.com/document/d/16GSehop1nBWP-EZeDTTo2YmLopc8bvY9WeMNdgIfLsA/edit"
   },
   {
-   "id": "wed-azu",
-   "text": "Ask the team for suggestions for Azu at the Wed 16 session",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-strat",
+   "text": "Flag Strategia to Azu + ask the team for her Wed 16 ideas",
+   "category": "💼 THURSDAY 10 DEC"
   },
   {
-   "id": "wed-nexus",
-   "text": "Nexus+ (DID) call Thu 10: any replies?",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-ns",
+   "text": "Share North Star insights with the team",
+   "category": "💼 THURSDAY 10 DEC",
+   "url": "https://docs.google.com/document/d/1M8YZAU6_Yf5UOKsjuDAcfzaM7HT4cAgV0sH2moxhEhk/edit"
   },
   {
-   "id": "wed-fsd",
-   "text": "FSD 50: figure out last year's amount, then file the reconciliation",
-   "category": "💼 WEDNESDAY 9 DEC"
+   "id": "thu-sat",
+   "text": "SAT traveller QR for Friday's flight (and 5 Jan return)",
+   "category": "💼 THURSDAY 10 DEC"
   },
   {
-   "id": "wed-charge",
-   "text": "Chargé courses: bring them up (COR250 · 451 · 152 · 254 · 253)",
-   "category": "💼 WEDNESDAY 9 DEC"
-  },
-  {
-   "id": "wed-pp",
-   "text": "🛂 Print the passport renewal paperwork (all three)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-eric",
-   "text": "🔧 Note to Eric: the wall in the middle room (before Friday)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-joy",
-   "text": "🕹 Look up USB 4-way joysticks to ship to 1080",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-pack",
+   "id": "thu-pack",
    "text": "🧳 Canada packing (you fly Fri 15:40)",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-mac",
+   "id": "thu-joy",
+   "text": "🕹 Look up USB 4-way joysticks to ship to 1080",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "thu-iptv",
+   "text": "📺 TiviMate login onto the second Chromecast (Settings › Playlists)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "thu-mac",
    "text": "Sort the MacBook desktop",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-crd",
+   "id": "thu-crd",
    "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door",
    "category": "🔧 TECH"
   }
