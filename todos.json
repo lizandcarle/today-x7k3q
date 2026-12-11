@@ -1,136 +1,125 @@
 {
- "date": "2026-12-10",
- "updated": "2026-12-09 18:11",
- "note": "Thursday: last full day before Canada. Passports and packing are the real deadline.",
- "items": [
-  {
-   "id": "trellis",
-   "text": "🌿 OPEN MEF-TRELLIS: your main list now (TODAY / TOMORROW at the top)",
-   "category": "🔗 YOUR LIST",
-   "type": "ref",
-   "url": "https://henryboo.net/meftrellis/"
-  },
-  {
-   "id": "tfsa",
-   "text": "💰 Top up the TFSA and RRSP (urgent since Monday)",
-   "category": "🔴 FIRST"
-  },
-  {
-   "id": "pp",
-   "text": "🛂 Verify / print the passport renewal paperwork (all three) before Friday's flight",
-   "category": "🔴 FIRST"
-  },
-  {
-   "id": "gym-chest",
-   "category": "💪 EXERCISE — DAY 1 AT THE GYM (provisional until you see the place)",
-   "text": "Chest press"
-  },
-  {
-   "id": "gym-row",
-   "category": "💪 EXERCISE — DAY 1 AT THE GYM (provisional until you see the place)",
-   "text": "Seated row"
-  },
-  {
-   "id": "gym-ohp",
-   "category": "💪 EXERCISE — DAY 1 AT THE GYM (provisional until you see the place)",
-   "text": "Shoulder press"
-  },
-  {
-   "id": "gym-pulldown",
-   "category": "💪 EXERCISE — DAY 1 AT THE GYM (provisional until you see the place)",
-   "text": "Lat pulldown"
-  },
-  {
-   "id": "gym-curl",
-   "category": "💪 EXERCISE — DAY 1 AT THE GYM (provisional until you see the place)",
-   "text": "Curls"
-  },
-  {
-   "id": "ex-beatsaber",
-   "category": "💪 EXERCISE — DAY 1 AT THE GYM (provisional until you see the place)",
-   "text": "Beat Saber, 30 min (stays home)"
-  },
-  {
-   "id": "ex-steps",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
-   "text": "7,000 steps"
-  },
-  {
-   "id": "ex-diet",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
-   "text": "Diet: 1,234 cal / 110g protein"
-  },
-  {
-   "id": "ex-vitamin",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
-   "text": "Multivitamin"
-  },
-  {
-   "id": "food-log",
-   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
-   "text": "🍽 Dictate meals to Orson; running total comes back"
-  },
-  {
-   "id": "thu-gcc",
-   "text": "09:00 GCC at AECID (Sonia covering)",
-   "category": "💼 THURSDAY 10 DEC"
-  },
-  {
-   "id": "thu-tc",
-   "text": "10:00 Toronto Centre intro (with Jennifer, Teams)",
-   "category": "💼 THURSDAY 10 DEC"
-  },
-  {
-   "id": "thu-ndb",
-   "text": "12:30 NDB / Mission IA management (Teams)",
-   "category": "💼 THURSDAY 10 DEC"
-  },
-  {
-   "id": "thu-did",
-   "text": "Ask to move the DID (Nexus+) call to January (case + line to DID ready)",
-   "category": "💼 THURSDAY 10 DEC",
-   "url": "https://docs.google.com/document/d/16GSehop1nBWP-EZeDTTo2YmLopc8bvY9WeMNdgIfLsA/edit"
-  },
-  {
-   "id": "thu-strat",
-   "text": "Flag Strategia to Azu + ask the team for her Wed 16 ideas",
-   "category": "💼 THURSDAY 10 DEC"
-  },
-  {
-   "id": "thu-ns",
-   "text": "Share North Star insights with the team",
-   "category": "💼 THURSDAY 10 DEC",
-   "url": "https://docs.google.com/document/d/1M8YZAU6_Yf5UOKsjuDAcfzaM7HT4cAgV0sH2moxhEhk/edit"
-  },
-  {
-   "id": "thu-sat",
-   "text": "SAT traveller QR for Friday's flight (and 5 Jan return)",
-   "category": "💼 THURSDAY 10 DEC"
-  },
-  {
-   "id": "thu-pack",
-   "text": "🧳 Canada packing (you fly Fri 15:40)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "thu-joy",
-   "text": "🕹 Look up USB 4-way joysticks to ship to 1080",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "thu-iptv",
-   "text": "📺 TiviMate login onto the second Chromecast (Settings › Playlists)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "thu-mac",
-   "text": "Sort the MacBook desktop",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "thu-crd",
-   "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door",
-   "category": "🔧 TECH"
-  }
- ]
+  "date": "2026-12-11",
+  "updated": "2026-12-10 18:20",
+  "note": "Friday: travel day. Office in the morning, MRO at noon, wheels up 15:40. Holiday workout from here on.",
+  "items": [
+    {
+      "id": "trellis",
+      "text": "🌿 OPEN MEF-TRELLIS: your main list now (TODAY / TOMORROW at the top)",
+      "category": "🔗 YOUR LIST",
+      "type": "ref",
+      "url": "https://henryboo.net/meftrellis/"
+    },
+    {
+      "id": "tfsa",
+      "text": "💰 Top up the TFSA and RRSP (urgent since Monday)",
+      "category": "🔴 FIRST"
+    },
+    {
+      "id": "pp",
+      "text": "🛂 Passport renewal paperwork (all three) verified / printed, in the bag",
+      "category": "🔴 FIRST"
+    },
+    {
+      "id": "ex-press",
+      "text": "Incline push-ups, hands on counter or bed edge × 10–12",
+      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+    },
+    {
+      "id": "ex-row",
+      "text": "Backpack rows × 10–12",
+      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+    },
+    {
+      "id": "ex-ohp",
+      "text": "Backpack overhead press × 10–12",
+      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+    },
+    {
+      "id": "ex-squat",
+      "text": "Sit-to-stand from a chair × 12–15",
+      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+    },
+    {
+      "id": "ex-wallsit",
+      "text": "Wall sit, 30–45 sec",
+      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+    },
+    {
+      "id": "ex-bridge",
+      "text": "Glute bridge × 12–15",
+      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+    },
+    {
+      "id": "ex-steps",
+      "text": "7,000 steps (airports count)",
+      "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+    },
+    {
+      "id": "ex-diet",
+      "text": "Diet: 1,234 cal / 110g protein",
+      "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+    },
+    {
+      "id": "ex-vitamin",
+      "text": "Multivitamin",
+      "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+    },
+    {
+      "id": "food-log",
+      "category": "🥗 DAILY HABITS (these do not advance the cycle)",
+      "text": "🍽 Dictate meals to Orson; running total comes back"
+    },
+    {
+      "id": "fri-did",
+      "text": "09:00 Nexus+ (DID) call, Teams, unless it moved to January",
+      "category": "💼 FRIDAY 11 DEC (last morning in the office)",
+      "url": "https://docs.google.com/document/d/16GSehop1nBWP-EZeDTTo2YmLopc8bvY9WeMNdgIfLsA/edit"
+    },
+    {
+      "id": "fri-ooo",
+      "text": "Set your out-of-office (away 11 Dec to 5 Jan)",
+      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
+    },
+    {
+      "id": "fri-seek",
+      "text": "Thank David Seekings for closing today",
+      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
+    },
+    {
+      "id": "fri-gift",
+      "text": "🎁 San Martín gift cards: the team of four, plus one",
+      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
+    },
+    {
+      "id": "fri-sat",
+      "text": "SAT traveller QR for today's flight (and the 5 Jan return)",
+      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
+    },
+    {
+      "id": "fri-mro",
+      "text": "12:00 MRO embassy to airport · 15:40 AV555 GUA to SAL",
+      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
+    },
+    {
+      "id": "fri-bag",
+      "text": "🧳 Last check: passports, forms, chargers in the bag",
+      "category": "🏠 HOME"
+    },
+    {
+      "id": "thu-joy",
+      "text": "🕹 USB 4-way joysticks to ship to 1080 (now on the shopping list)",
+      "category": "🏠 HOME"
+    },
+    {
+      "id": "fri-api",
+      "text": "🌿 Upload api.php to henryboo.net/meftrellis (Trellis lock; file in iMessage)",
+      "category": "🔧 TECH"
+    },
+    {
+      "id": "thu-crd",
+      "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door",
+      "category": "🔧 TECH"
+    }
+  ]
 }
