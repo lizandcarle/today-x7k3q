@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026-12-10 18:20",
-  "note": "Friday: travel day. Office in the morning, MRO at noon, wheels up 15:40. Holiday workout from here on.",
+  "date": "2026-12-12",
+  "updated": "2026-12-11 18:22",
+  "note": "Saturday: arrival day. Land, bus, Owen Sound, rest of the day is yours.",
   "items": [
     {
       "id": "trellis",
@@ -11,14 +11,14 @@
       "url": "https://henryboo.net/meftrellis/"
     },
     {
-      "id": "tfsa",
-      "text": "💰 Top up the TFSA and RRSP (urgent since Monday)",
-      "category": "🔴 FIRST"
+      "id": "sat-land",
+      "text": "05:20 land Toronto Pearson T1",
+      "category": "✈️ SATURDAY 12 DEC: ARRIVAL"
     },
     {
-      "id": "pp",
-      "text": "🛂 Passport renewal paperwork (all three) verified / printed, in the bag",
-      "category": "🔴 FIRST"
+      "id": "sat-bus",
+      "text": "07:50 FlixBus T1 to Owen Sound (arrives 11:00), booking 3389387855",
+      "category": "✈️ SATURDAY 12 DEC: ARRIVAL"
     },
     {
       "id": "ex-press",
@@ -52,7 +52,7 @@
     },
     {
       "id": "ex-steps",
-      "text": "7,000 steps (airports count)",
+      "text": "7,000 steps (Pearson's corridors count)",
       "category": "🥗 DAILY HABITS (these do not advance the cycle)"
     },
     {
@@ -71,55 +71,19 @@
       "text": "🍽 Dictate meals to Orson; running total comes back"
     },
     {
-      "id": "fri-did",
-      "text": "09:00 Nexus+ (DID) call, Teams, unless it moved to January",
-      "category": "💼 FRIDAY 11 DEC (last morning in the office)",
-      "url": "https://docs.google.com/document/d/16GSehop1nBWP-EZeDTTo2YmLopc8bvY9WeMNdgIfLsA/edit"
-    },
-    {
-      "id": "fri-ooo",
-      "text": "Set your out-of-office (away 11 Dec to 5 Jan)",
-      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
-    },
-    {
-      "id": "fri-seek",
-      "text": "Thank David Seekings for closing today",
-      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
-    },
-    {
-      "id": "fri-gift",
-      "text": "🎁 San Martín gift cards: the team of four, plus one",
-      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
-    },
-    {
-      "id": "fri-sat",
-      "text": "SAT traveller QR for today's flight (and the 5 Jan return)",
-      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
-    },
-    {
-      "id": "fri-mro",
-      "text": "12:00 MRO embassy to airport · 15:40 AV555 GUA to SAL",
-      "category": "💼 FRIDAY 11 DEC (last morning in the office)"
-    },
-    {
-      "id": "fri-bag",
-      "text": "🧳 Last check: passports, forms, chargers in the bag",
+      "id": "sat-settle",
+      "text": "Settle in at 1080",
       "category": "🏠 HOME"
     },
     {
       "id": "thu-joy",
-      "text": "🕹 USB 4-way joysticks to ship to 1080 (now on the shopping list)",
+      "text": "🕹 USB 4-way joysticks to order to 1080 (shopping list)",
       "category": "🏠 HOME"
     },
     {
-      "id": "fri-api",
-      "text": "🌿 Upload api.php to henryboo.net/meftrellis (Trellis lock; file in iMessage)",
-      "category": "🔧 TECH"
-    },
-    {
-      "id": "thu-crd",
-      "text": "🛟 Chrome Remote Desktop on both closet Macs + pick a phone door",
-      "category": "🔧 TECH"
+      "id": "sat-eero",
+      "text": "Kijiji / Marketplace: second-hand eero (not ISP-locked)",
+      "category": "🏠 HOME"
     }
   ]
 }
