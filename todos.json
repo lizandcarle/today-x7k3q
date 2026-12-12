@@ -1,89 +1,89 @@
 {
-  "date": "2026-12-12",
-  "updated": "2026-12-11 18:22",
-  "note": "Saturday: arrival day. Land, bus, Owen Sound, rest of the day is yours.",
-  "items": [
-    {
-      "id": "trellis",
-      "text": "🌿 OPEN MEF-TRELLIS: your main list now (TODAY / TOMORROW at the top)",
-      "category": "🔗 YOUR LIST",
-      "type": "ref",
-      "url": "https://henryboo.net/meftrellis/"
-    },
-    {
-      "id": "sat-land",
-      "text": "05:20 land Toronto Pearson T1",
-      "category": "✈️ SATURDAY 12 DEC: ARRIVAL"
-    },
-    {
-      "id": "sat-bus",
-      "text": "07:50 FlixBus T1 to Owen Sound (arrives 11:00), booking 3389387855",
-      "category": "✈️ SATURDAY 12 DEC: ARRIVAL"
-    },
-    {
-      "id": "ex-press",
-      "text": "Incline push-ups, hands on counter or bed edge × 10–12",
-      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
-    },
-    {
-      "id": "ex-row",
-      "text": "Backpack rows × 10–12",
-      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
-    },
-    {
-      "id": "ex-ohp",
-      "text": "Backpack overhead press × 10–12",
-      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
-    },
-    {
-      "id": "ex-squat",
-      "text": "Sit-to-stand from a chair × 12–15",
-      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
-    },
-    {
-      "id": "ex-wallsit",
-      "text": "Wall sit, 30–45 sec",
-      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
-    },
-    {
-      "id": "ex-bridge",
-      "text": "Glute bridge × 12–15",
-      "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
-    },
-    {
-      "id": "ex-steps",
-      "text": "7,000 steps (Pearson's corridors count)",
-      "category": "🥗 DAILY HABITS (these do not advance the cycle)"
-    },
-    {
-      "id": "ex-diet",
-      "text": "Diet: 1,234 cal / 110g protein",
-      "category": "🥗 DAILY HABITS (these do not advance the cycle)"
-    },
-    {
-      "id": "ex-vitamin",
-      "text": "Multivitamin",
-      "category": "🥗 DAILY HABITS (these do not advance the cycle)"
-    },
-    {
-      "id": "food-log",
-      "category": "🥗 DAILY HABITS (these do not advance the cycle)",
-      "text": "🍽 Dictate meals to Orson; running total comes back"
-    },
-    {
-      "id": "sat-settle",
-      "text": "Settle in at 1080",
-      "category": "🏠 HOME"
-    },
-    {
-      "id": "thu-joy",
-      "text": "🕹 USB 4-way joysticks to order to 1080 (shopping list)",
-      "category": "🏠 HOME"
-    },
-    {
-      "id": "sat-eero",
-      "text": "Kijiji / Marketplace: second-hand eero (not ISP-locked)",
-      "category": "🏠 HOME"
-    }
-  ]
+ "date": "2026-12-13",
+ "updated": "2026-12-12 18:15 ET",
+ "note": "Sunday, leave day 2, in Owen Sound. Unpacking counts as cardio.",
+ "items": [
+  {
+   "id": "trellis",
+   "text": "🌿 OPEN MEF-TRELLIS: your main list now (TODAY / TOMORROW at the top)",
+   "category": "🔗 YOUR LIST",
+   "type": "ref",
+   "url": "https://henryboo.net/meftrellis/"
+  },
+  {
+   "id": "ex-press",
+   "text": "Incline push-ups, hands on counter or bed edge × 10–12",
+   "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+  },
+  {
+   "id": "ex-row",
+   "text": "Backpack rows × 10–12",
+   "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+  },
+  {
+   "id": "ex-ohp",
+   "text": "Backpack overhead press × 10–12",
+   "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+  },
+  {
+   "id": "ex-squat",
+   "text": "Sit-to-stand from a chair × 12–15",
+   "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+  },
+  {
+   "id": "ex-wallsit",
+   "text": "Wall sit, 30–45 sec",
+   "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+  },
+  {
+   "id": "ex-bridge",
+   "text": "Glute bridge × 12–15",
+   "category": "💪 EXERCISE — DAY 1, HOLIDAY VERSION (no dumbbells; 2 rounds, ~20 min)"
+  },
+  {
+   "id": "ex-steps",
+   "text": "7,000 steps (Owen Sound hills count double, morally)",
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+  },
+  {
+   "id": "ex-diet",
+   "text": "Diet: 1,234 cal / 110g protein",
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+  },
+  {
+   "id": "ex-vitamin",
+   "text": "Multivitamin",
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+  },
+  {
+   "id": "food-log",
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)",
+   "text": "🍽 Dictate meals to Orson; running total comes back"
+  },
+  {
+   "id": "sun-lily",
+   "text": "Get Lily to sign her passport form",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "sun-switch",
+   "text": "Plug in the smart switches and Chromecast at 1080",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "sun-data",
+   "text": "Canada data for the laptop: eSIM vs prepaid SIM",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "thu-joy",
+   "text": "🕹 USB 4-way joysticks to order to 1080 (shopping list)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "sat-eero",
+   "text": "Kijiji / Marketplace: second-hand eero (not ISP-locked)",
+   "category": "🏠 HOME"
+  }
+ ]
 }
