@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13",
- "updated": "2026-12-12 18:15 ET",
- "note": "Sunday, leave day 2, in Owen Sound. Unpacking counts as cardio.",
+ "date": "2026-12-14",
+ "updated": "2026-12-13 18:25 ET",
+ "note": "Monday, leave day 3, Owen Sound. Money day: the TFSA and RRSP will not top themselves up.",
  "items": [
   {
    "id": "trellis",
@@ -61,8 +61,18 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
+   "id": "mon-tfsa",
+   "text": "💰 Top up TFSA and RRSP",
+   "category": "🏠 HOME"
+  },
+  {
    "id": "sun-lily",
    "text": "Get Lily to sign her passport form",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "mon-ppt",
+   "text": "Verify / print the passport renewal paperwork (all three)",
    "category": "🏠 HOME"
   },
   {
