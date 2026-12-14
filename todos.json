@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14",
- "updated": "2026-12-13 18:25 ET",
- "note": "Monday, leave day 3, Owen Sound. Money day: the TFSA and RRSP will not top themselves up.",
+ "date": "2026-12-15",
+ "updated": "2026-12-14 18:15 ET",
+ "note": "Tuesday, leave day 5, Owen Sound. Aidan check is Wednesday; guests Saturday.",
  "items": [
   {
    "id": "trellis",
@@ -9,11 +9,6 @@
    "category": "🔗 YOUR LIST",
    "type": "ref",
    "url": "https://henryboo.net/meftrellis/"
-  },
-  {
-   "id": "mon-wall",
-   "text": "🔴 #1: Call the contractor about the wall he broke in the office",
-   "category": "🔴 FIRST THING"
   },
   {
    "id": "ex-press",
@@ -66,34 +61,39 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "mon-tfsa",
-   "text": "💰 Top up TFSA and RRSP",
+   "id": "tue-tfsa",
+   "text": "💰 Top up TFSA and RRSP (still urgent)",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-ppt",
-   "text": "Verify / print the passport renewal paperwork (all three)",
+   "id": "tue-photos",
+   "text": "Passport photos for you and Julie",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-switch",
-   "text": "Plug in the smart switches and Chromecast at 1080",
+   "id": "tue-eero",
+   "text": "Order the eero 6+ refurb to 1080",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-data",
-   "text": "Canada data for the laptop: eSIM vs prepaid SIM",
+   "id": "tue-switch",
+   "text": "Plug in the smart switches and Chromecast",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-joy",
-   "text": "🕹 USB 4-way joysticks to order to 1080 (shopping list)",
+   "id": "tue-viture",
+   "text": "VITURE claim: search Gmail for 'viture'",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-eero",
-   "text": "Kijiji / Marketplace: second-hand eero (not ISP-locked)",
-   "category": "🏠 HOME"
+   "id": "tue-heater",
+   "text": "Look at parabolic heaters + standing desks",
+   "category": "🛒 SHOPPING"
+  },
+  {
+   "id": "tue-mac",
+   "text": "Sort the MacBook desktop",
+   "category": "💻 TECH"
   }
  ]
 }
