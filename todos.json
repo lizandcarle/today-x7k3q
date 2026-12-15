@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "2026-12-15 18:20 ET",
- "note": "Wednesday, leave day 6, Owen Sound. Aidan day: guests Saturday.",
+ "updated": "2026-12-15 18:25 ET",
+ "note": "Wednesday, leave day 6, Owen Sound. Wall fixed; guests Saturday.",
  "items": [
   {
    "id": "trellis",
@@ -59,16 +59,6 @@
    "id": "food-log",
    "category": "🥗 DAILY HABITS (these do not advance the cycle)",
    "text": "🍽 Dictate meals to Orson; running total comes back"
-  },
-  {
-   "id": "wed-aidan",
-   "text": "🔨 Aidan: no word on the office wall? Chase him (info@boulderandbeam.com). Guests Saturday",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-planb",
-   "text": "Guest-room plan B if the wall is not fixed in time",
-   "category": "🏠 HOME"
   },
   {
    "id": "wed-tfsa",
