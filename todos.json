@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15",
- "updated": "2026-12-14 18:15 ET",
- "note": "Tuesday, leave day 5, Owen Sound. Aidan check is Wednesday; guests Saturday.",
+ "date": "2026-12-16",
+ "updated": "2026-12-15 18:20 ET",
+ "note": "Wednesday, leave day 6, Owen Sound. Aidan day: guests Saturday.",
  "items": [
   {
    "id": "trellis",
@@ -61,39 +61,54 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "tue-tfsa",
-   "text": "💰 Top up TFSA and RRSP (still urgent)",
+   "id": "wed-aidan",
+   "text": "🔨 Aidan: no word on the office wall? Chase him (info@boulderandbeam.com). Guests Saturday",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-photos",
+   "id": "wed-planb",
+   "text": "Guest-room plan B if the wall is not fixed in time",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-tfsa",
+   "text": "💰 Top up TFSA and RRSP (urgent since 7 Dec)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-eero",
+   "text": "Order the eero 6+ refurb to 1080 (needs to land before 5 Jan)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-photos",
    "text": "Passport photos for you and Julie",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-eero",
-   "text": "Order the eero 6+ refurb to 1080",
+   "id": "wed-lily",
+   "text": "Lily: any firmer arrival date?",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-switch",
+   "id": "wed-switch",
    "text": "Plug in the smart switches and Chromecast",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-viture",
+   "id": "wed-viture",
    "text": "VITURE claim: search Gmail for 'viture'",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-heater",
-   "text": "Look at parabolic heaters + standing desks",
+   "id": "wed-bathlight",
+   "text": "Motion-sensor bulb for the bathroom (links in Trellis SHOPPING LIST)",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "tue-mac",
-   "text": "Sort the MacBook desktop",
-   "category": "💻 TECH"
+   "id": "wed-heater",
+   "text": "Look at parabolic heaters + standing desks",
+   "category": "🛒 SHOPPING"
   }
  ]
 }
