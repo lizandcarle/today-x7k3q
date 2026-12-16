@@ -1,7 +1,7 @@
 {
- "date": "2026-12-16",
- "updated": "2026-12-15 18:25 ET",
- "note": "Wednesday, leave day 6, Owen Sound. Wall fixed; guests Saturday.",
+ "date": "2026-12-17",
+ "updated": "2026-12-16 18:15 ET",
+ "note": "Thursday, leave day 7, Owen Sound. Guest room ready; guests Saturday. Dune opens Friday.",
  "items": [
   {
    "id": "trellis",
@@ -61,42 +61,27 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "wed-tfsa",
+   "id": "thu-eero",
+   "text": "Order the eero 6+ refurb to 1080 (amazon.ca, $161.99; must land before 5 Jan)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "thu-tfsa",
    "text": "💰 Top up TFSA and RRSP (urgent since 7 Dec)",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-eero",
-   "text": "Order the eero 6+ refurb to 1080 (needs to land before 5 Jan)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-photos",
-   "text": "Passport photos for you and Julie",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-lily",
-   "text": "Lily: any firmer arrival date?",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-switch",
+   "id": "thu-switch",
    "text": "Plug in the smart switches and Chromecast",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-viture",
-   "text": "VITURE claim: search Gmail for 'viture'",
+   "id": "thu-dune",
+   "text": "🎬 Dune: Part Three opens Fri 18: pick a showtime",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-bathlight",
-   "text": "Motion-sensor bulb for the bathroom (links in Trellis SHOPPING LIST)",
-   "category": "🛒 SHOPPING"
-  },
-  {
-   "id": "wed-heater",
+   "id": "thu-heater",
    "text": "Look at parabolic heaters + standing desks",
    "category": "🛒 SHOPPING"
   }
