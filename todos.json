@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17",
- "updated": "2026-12-16 18:15 ET",
- "note": "Thursday, leave day 7, Owen Sound. Guest room ready; guests Saturday. Dune opens Friday.",
+ "date": "2026-12-18",
+ "updated": "2026-12-17 18:20 ET",
+ "note": "Friday, leave day 8, Owen Sound. Dune opens today; guests (and maybe Lily) tomorrow.",
  "items": [
   {
    "id": "trellis",
@@ -61,29 +61,39 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "thu-eero",
-   "text": "Order the eero 6+ refurb to 1080 (amazon.ca, $161.99; must land before 5 Jan)",
+   "id": "fri-dune",
+   "text": "🎬 Dune: Part Three opens today (showtime picked?)",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-tfsa",
+   "id": "fri-lily",
+   "text": "Lily's passport form ready to sign (she may arrive Sat)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "fri-eero",
+   "text": "Order the eero 6+ refurb (must land before 5 Jan)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "fri-tfsa",
    "text": "💰 Top up TFSA and RRSP (urgent since 7 Dec)",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-switch",
+   "id": "fri-switch",
    "text": "Plug in the smart switches and Chromecast",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-dune",
-   "text": "🎬 Dune: Part Three opens Fri 18: pick a showtime",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "thu-heater",
+   "id": "fri-heater",
    "text": "Look at parabolic heaters + standing desks",
    "category": "🛒 SHOPPING"
+  },
+  {
+   "id": "fri-kitchen",
+   "text": "🥽 Kitchen VR: Option B walk-through with Julie (henryboo.net/kitchen-vr-ff)",
+   "category": "🔧 TECH"
   }
  ]
 }
