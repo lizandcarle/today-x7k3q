@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-17 18:20 ET",
- "note": "Friday, leave day 8, Owen Sound. Dune opens today; guests (and maybe Lily) tomorrow.",
+ "date": "2026-12-19",
+ "updated": "2026-12-18 18:20 ET",
+ "note": "Saturday, leave day 9, Owen Sound. Guests arrive (and maybe Lily).",
  "items": [
   {
    "id": "trellis",
@@ -61,38 +61,33 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "fri-dune",
-   "text": "🎬 Dune: Part Three opens today (showtime picked?)",
+   "id": "sat-lily",
+   "text": "Lily's passport form: get her signature if she arrives",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-lily",
-   "text": "Lily's passport form ready to sign (she may arrive Sat)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "fri-eero",
+   "id": "sat-eero",
    "text": "Order the eero 6+ refurb (must land before 5 Jan)",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-tfsa",
+   "id": "sat-tfsa",
    "text": "💰 Top up TFSA and RRSP (urgent since 7 Dec)",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-switch",
+   "id": "sat-switch",
    "text": "Plug in the smart switches and Chromecast",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-heater",
+   "id": "sat-heater",
    "text": "Look at parabolic heaters + standing desks",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "fri-kitchen",
-   "text": "🥽 Kitchen VR: Option B walk-through with Julie (henryboo.net/kitchen-vr-ff)",
+   "id": "sat-kitchen",
+   "text": "🥽 Kitchen VR: show Julie Option B + peninsula (phone thumb stick now works)",
    "category": "🔧 TECH"
   }
  ]
