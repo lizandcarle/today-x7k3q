@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-18 18:20 ET",
- "note": "Saturday, leave day 9, Owen Sound. Guests arrive (and maybe Lily).",
+ "date": "2026-12-20",
+ "updated": "2026-12-19 18:20 ET",
+ "note": "Sunday, leave day 10, Owen Sound. Lily here; Jenn tomorrow.",
  "items": [
   {
    "id": "trellis",
@@ -61,33 +61,38 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "sat-lily",
-   "text": "Lily's passport form: get her signature if she arrives",
+   "id": "sun-cass",
+   "text": "🎁 Email Cassandra + send her $200 for Christmas presents",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-eero",
-   "text": "Order the eero 6+ refurb (must land before 5 Jan)",
+   "id": "sun-lily",
+   "text": "Lily's passport form: get her signature",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-tfsa",
+   "id": "sun-tfsa",
    "text": "💰 Top up TFSA and RRSP (urgent since 7 Dec)",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-switch",
-   "text": "Plug in the smart switches and Chromecast",
+   "id": "sun-switch",
+   "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-heater",
-   "text": "Look at parabolic heaters + standing desks",
+   "id": "sun-heater",
+   "text": "Look at parabolic heaters",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "sat-kitchen",
-   "text": "🥽 Kitchen VR: show Julie Option B + peninsula (try the new phone thumb stick)",
+   "id": "sun-joy",
+   "text": "🕹 Joystick + 4-way gate arrive: fit the gate (power supply Mon)",
+   "category": "🔧 TECH"
+  },
+  {
+   "id": "sun-kitchen",
+   "text": "🥽 Kitchen VR with Julie: ours vs builder's plan, with and without the table",
    "category": "🔧 TECH"
   }
  ]
