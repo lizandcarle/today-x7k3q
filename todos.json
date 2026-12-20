@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
- "updated": "2026-12-19 18:20 ET",
- "note": "Sunday, leave day 10, Owen Sound. Lily here; Jenn tomorrow.",
+ "date": "2026-12-21",
+ "updated": "2026-12-20 18:15 ET",
+ "note": "Monday, leave day 11, Owen Sound. Jenn arrives 11:00; Charlotte Tuesday.",
  "items": [
   {
    "id": "trellis",
@@ -61,38 +61,53 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "sun-cass",
-   "text": "🎁 Email Cassandra + send her $200 for Christmas presents",
+   "id": "mon-jenn",
+   "text": "11:00 Pick up Jenn: FlixBus, Owen Sound Transit Terminal (1020 3rd Ave E)",
+   "category": "🕘 MONDAY"
+  },
+  {
+   "id": "mon-lib",
+   "text": "🍁 Library card: open 1–8 pm Mondays (824 1st Ave W, photo ID + proof of address)",
+   "category": "🕘 MONDAY"
+  },
+  {
+   "id": "mon-aidan",
+   "text": "📧 Forward the newest 'where we've landed' email to Aidan",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-lily",
+   "id": "mon-photos",
+   "text": "Passport photos for you and Julie (Lily too)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "mon-lily",
    "text": "Lily's passport form: get her signature",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-tfsa",
-   "text": "💰 Top up TFSA and RRSP (urgent since 7 Dec)",
+   "id": "mon-tfsa",
+   "text": "💰 Top up TFSA and RRSP: step one is just looking up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-switch",
+   "id": "mon-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-heater",
+   "id": "mon-heater",
    "text": "Look at parabolic heaters",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "sun-joy",
-   "text": "🕹 Joystick + 4-way gate arrive: fit the gate (power supply Mon)",
+   "id": "mon-psu",
+   "text": "🔌 PSU arrives: wire up the joystick + 4-way gate",
    "category": "🔧 TECH"
   },
   {
-   "id": "sun-kitchen",
-   "text": "🥽 Kitchen VR with Julie: ours vs builder's plan, with and without the table",
+   "id": "mon-viture",
+   "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
  ]
