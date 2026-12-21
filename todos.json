@@ -1,7 +1,7 @@
 {
- "date": "2026-12-21",
- "updated": "2026-12-20 18:15 ET",
- "note": "Monday, leave day 11, Owen Sound. Jenn arrives 11:00; Charlotte Tuesday.",
+ "date": "2026-12-22",
+ "updated": "2026-12-21 18:20 ET",
+ "note": "Tuesday, leave day 12, Owen Sound. Charlotte and Brenda arrive; Jenn and Lily already here.",
  "items": [
   {
    "id": "trellis",
@@ -61,52 +61,57 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "mon-jenn",
-   "text": "11:00 Pick up Jenn: FlixBus, Owen Sound Transit Terminal (1020 3rd Ave E)",
-   "category": "🕘 MONDAY"
+   "id": "tue-charlotte",
+   "text": "🧳 Charlotte and Brenda arrive",
+   "category": "🕘 TUESDAY"
   },
   {
-   "id": "mon-lib",
-   "text": "🍁 Library card: open 1–8 pm Mondays (824 1st Ave W, photo ID + proof of address)",
-   "category": "🕘 MONDAY"
-  },
-  {
-   "id": "mon-aidan",
-   "text": "📧 Forward the newest 'where we've landed' email to Aidan",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "mon-photos",
-   "text": "Passport photos for you and Julie (Lily too)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "mon-lily",
-   "text": "Lily's passport form: get her signature",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "mon-tfsa",
+   "id": "tue-tfsa",
    "text": "💰 Top up TFSA and RRSP: step one is just looking up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-switch",
+   "id": "tue-photos",
+   "text": "Passport photos for you, Julie and Lily",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "tue-forms",
+   "text": "Passport forms: print, then Lily signs hers",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "tue-slate",
+   "text": "Accept the Slate Plus subscription (email to slateplus@henryboo.net)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "tue-lib",
+   "text": "🍁 Library card (824 1st Ave W, photo ID + proof of address; before 5 Jan)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "tue-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-heater",
-   "text": "Look at parabolic heaters",
+   "id": "tue-heater",
+   "text": "Parabolic heater: still looking",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "mon-psu",
-   "text": "🔌 PSU arrives: wire up the joystick + 4-way gate",
+   "id": "tue-marvin",
+   "text": "🤖 Fire Marvin's full reset before Fri 25",
    "category": "🔧 TECH"
   },
   {
-   "id": "mon-viture",
+   "id": "tue-psu",
+   "text": "🔌 Wire up the joystick + 4-way gate",
+   "category": "🔧 TECH"
+  },
+  {
+   "id": "tue-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
