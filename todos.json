@@ -56,6 +56,11 @@
    "category": "🥗 DAILY HABITS (these do not advance the cycle)"
   },
   {
+   "id": "ex-allergy",
+   "text": "💊 Allergy medication (every day in Canada)",
+   "category": "🥗 DAILY HABITS (these do not advance the cycle)"
+  },
+  {
    "id": "food-log",
    "category": "🥗 DAILY HABITS (these do not advance the cycle)",
    "text": "🍽 Dictate meals to Orson; running total comes back"
