@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
- "updated": "2026-12-21 18:20 ET",
- "note": "Tuesday, leave day 12, Owen Sound. Charlotte and Brenda arrive; Jenn and Lily already here.",
+ "date": "2026-12-23",
+ "updated": "2026-12-22 18:15 ET",
+ "note": "Wednesday, leave day 13, Owen Sound. Full house: Lily, Jenn, Charlotte, Brenda; Christy Thursday.",
  "items": [
   {
    "id": "trellis",
@@ -66,57 +66,62 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "tue-charlotte",
-   "text": "🧳 Charlotte and Brenda arrive",
-   "category": "🕘 TUESDAY"
+   "id": "wed-pete",
+   "text": "🎂 Pete's birthday is next Wed (30th): both cards ready; anything else from you?",
+   "category": "🕘 WEDNESDAY"
   },
   {
-   "id": "tue-tfsa",
-   "text": "💰 Top up TFSA and RRSP: step one is just looking up the two balances",
+   "id": "wed-lily",
+   "text": "Print Lily's passport form; Lily signs it",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-photos",
+   "id": "wed-photos",
    "text": "Passport photos for you, Julie and Lily",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-forms",
-   "text": "Passport forms: print, then Lily signs hers",
+   "id": "wed-tfsa",
+   "text": "💰 TFSA and RRSP: look up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-slate",
-   "text": "Accept the Slate Plus subscription (email to slateplus@henryboo.net)",
+   "id": "wed-audio",
+   "text": "🎧 Collect the Christmas audiobooks before Friday",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-lib",
-   "text": "🍁 Library card (824 1st Ave W, photo ID + proof of address; before 5 Jan)",
+   "id": "wed-slate",
+   "text": "Accept the Slate Plus subscription",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-switch",
+   "id": "wed-lib",
+   "text": "🍁 Library card (proof of address: Diallog bill in Gmail)",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "wed-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "tue-heater",
+   "id": "wed-heater",
    "text": "Parabolic heater: still looking",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "tue-marvin",
+   "id": "wed-marvin",
    "text": "🤖 Fire Marvin's full reset before Fri 25",
    "category": "🔧 TECH"
   },
   {
-   "id": "tue-psu",
-   "text": "🔌 Wire up the joystick + 4-way gate",
+   "id": "wed-mister",
+   "text": "🕹 Set up MiSTer: gather monitor, power supply, video cable, joystick",
    "category": "🔧 TECH"
   },
   {
-   "id": "tue-viture",
+   "id": "wed-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
