@@ -1,7 +1,7 @@
 {
- "date": "2026-12-23",
- "updated": "2026-12-22 18:15 ET",
- "note": "Wednesday, leave day 13, Owen Sound. Full house: Lily, Jenn, Charlotte, Brenda; Christy Thursday.",
+ "date": "2026-12-24",
+ "updated": "2026-12-23 18:15 ET",
+ "note": "Christmas Eve, leave day 14, Owen Sound. Christy arrives; Hilary and Justine tomorrow.",
  "items": [
   {
    "id": "trellis",
@@ -66,62 +66,57 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "wed-pete",
-   "text": "🎂 Pete's birthday is next Wed (30th): both cards ready; anything else from you?",
-   "category": "🕘 WEDNESDAY"
+   "id": "thu-christy",
+   "text": "🧳 Christy arrives",
+   "category": "🎄 CHRISTMAS EVE"
   },
   {
-   "id": "wed-lily",
-   "text": "Print Lily's passport form; Lily signs it",
+   "id": "thu-audio",
+   "text": "🎧 Christmas audiobooks into one folder (Carol, Dave and Morley, Sedaris)",
+   "category": "🎄 CHRISTMAS EVE"
+  },
+  {
+   "id": "thu-lily",
+   "text": "Print Lily's passport form; she signs",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-photos",
+   "id": "thu-photos",
    "text": "Passport photos for you, Julie and Lily",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-tfsa",
+   "id": "thu-tfsa",
    "text": "💰 TFSA and RRSP: look up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-audio",
-   "text": "🎧 Collect the Christmas audiobooks before Friday",
+   "id": "thu-pete",
+   "text": "🎂 Pete (Wed 30): anything besides the two cards?",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-slate",
-   "text": "Accept the Slate Plus subscription",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-lib",
-   "text": "🍁 Library card (proof of address: Diallog bill in Gmail)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-switch",
+   "id": "thu-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-heater",
-   "text": "Parabolic heater: still looking",
+   "id": "thu-shop",
+   "text": "SCOTTeVEST vest and shirts; parabolic heater",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "wed-marvin",
-   "text": "🤖 Fire Marvin's full reset before Fri 25",
+   "id": "thu-marvin",
+   "text": "🤖 LAST DAY: fire Marvin's full reset",
    "category": "🔧 TECH"
   },
   {
-   "id": "wed-mister",
-   "text": "🕹 Set up MiSTer: gather monitor, power supply, video cable, joystick",
+   "id": "thu-mister",
+   "text": "🕹 Set up MiSTer: gather monitor, power, cable, joystick",
    "category": "🔧 TECH"
   },
   {
-   "id": "wed-viture",
+   "id": "thu-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
