@@ -1,7 +1,7 @@
 {
- "date": "2026-12-24",
- "updated": "2026-12-23 18:15 ET",
- "note": "Christmas Eve, leave day 14, Owen Sound. Christy arrives; Hilary and Justine tomorrow.",
+ "date": "2026-12-25",
+ "updated": "2026-12-24 18:15 ET",
+ "note": "Christmas Day, leave day 15, Owen Sound. Hilary and Justine come; Jenn leaves Sat 08:15.",
  "items": [
   {
    "id": "trellis",
@@ -66,57 +66,67 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "thu-christy",
-   "text": "🧳 Christy arrives",
-   "category": "🎄 CHRISTMAS EVE"
+   "id": "fri-guests",
+   "text": "🎄 Hilary and Justine arrive",
+   "category": "🎄 CHRISTMAS DAY"
   },
   {
-   "id": "thu-audio",
-   "text": "🎧 Christmas audiobooks into one folder (Carol, Dave and Morley, Sedaris)",
-   "category": "🎄 CHRISTMAS EVE"
+   "id": "fri-jenn-money",
+   "text": "💸 Interac $30 to Jenn (before she leaves Sat)",
+   "category": "🎄 CHRISTMAS DAY"
   },
   {
-   "id": "thu-lily",
+   "id": "fri-jenn-bus",
+   "text": "🚌 Plan Jenn's ride: Sat 08:15 bus, Transit Terminal (1020 3rd Ave E)",
+   "category": "🎄 CHRISTMAS DAY"
+  },
+  {
+   "id": "fri-lily",
    "text": "Print Lily's passport form; she signs",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-photos",
-   "text": "Passport photos for you, Julie and Lily",
+   "id": "fri-photos",
+   "text": "Passport photos for you, Julie and Lily (shops reopen after Boxing Day)",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-tfsa",
+   "id": "fri-tfsa",
    "text": "💰 TFSA and RRSP: look up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-pete",
+   "id": "fri-matthew",
+   "text": "🎂 Matthew (nephew) Mon 28: card or call?",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "fri-pete",
    "text": "🎂 Pete (Wed 30): anything besides the two cards?",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-switch",
+   "id": "fri-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-shop",
+   "id": "fri-shop",
    "text": "SCOTTeVEST vest and shirts; parabolic heater",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "thu-marvin",
-   "text": "🤖 LAST DAY: fire Marvin's full reset",
-   "category": "🔧 TECH"
+   "id": "fri-hp",
+   "text": "🎧 Harry Potter full-cast audiobook (Audible)",
+   "category": "🛒 SHOPPING"
   },
   {
-   "id": "thu-mister",
+   "id": "fri-mister",
    "text": "🕹 Set up MiSTer: gather monitor, power, cable, joystick",
    "category": "🔧 TECH"
   },
   {
-   "id": "thu-viture",
+   "id": "fri-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
