@@ -1,7 +1,7 @@
 {
- "date": "2026-12-25",
- "updated": "2026-12-24 18:15 ET",
- "note": "Christmas Day, leave day 15, Owen Sound. Hilary and Justine come; Jenn leaves Sat 08:15.",
+ "date": "2026-12-26",
+ "updated": "2026-12-25 18:20 ET",
+ "note": "Boxing Day, leave day 16, Owen Sound. Jenn's bus 08:15.",
  "items": [
   {
    "id": "trellis",
@@ -66,67 +66,67 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "fri-guests",
-   "text": "🎄 Hilary and Justine arrive",
-   "category": "🎄 CHRISTMAS DAY"
+   "id": "sat-bus",
+   "text": "🚌 08:15 Jenn's bus, Owen Sound Transit Terminal (1020 3rd Ave E)",
+   "category": "🎁 BOXING DAY"
   },
   {
-   "id": "fri-jenn-money",
-   "text": "💸 Interac $30 to Jenn (before she leaves Sat)",
-   "category": "🎄 CHRISTMAS DAY"
+   "id": "sat-jenn-money",
+   "text": "💸 Interac $30 to Jenn (if not done tonight)",
+   "category": "🎁 BOXING DAY"
   },
   {
-   "id": "fri-jenn-bus",
-   "text": "🚌 Plan Jenn's ride: Sat 08:15 bus, Transit Terminal (1020 3rd Ave E)",
-   "category": "🎄 CHRISTMAS DAY"
+   "id": "sat-shuffler",
+   "text": "🃏 Card shuffler hunt",
+   "category": "🎁 BOXING DAY"
   },
   {
-   "id": "fri-lily",
-   "text": "Print Lily's passport form; she signs",
+   "id": "sat-lily",
+   "text": "🛂 Lily signs her passport form",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-photos",
-   "text": "Passport photos for you, Julie and Lily (shops reopen after Boxing Day)",
+   "id": "sat-photos",
+   "text": "Passport photos for you, Julie and Lily",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-tfsa",
+   "id": "sat-tfsa",
    "text": "💰 TFSA and RRSP: look up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-matthew",
+   "id": "sat-matthew",
    "text": "🎂 Matthew (nephew) Mon 28: card or call?",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-pete",
+   "id": "sat-pete",
    "text": "🎂 Pete (Wed 30): anything besides the two cards?",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-switch",
+   "id": "sat-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-shop",
+   "id": "sat-movie",
+   "text": "🎬 Leave the World Behind (Julia Roberts)",
+   "category": "🍿 MOVIES"
+  },
+  {
+   "id": "sat-shop",
    "text": "SCOTTeVEST vest and shirts; parabolic heater",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "fri-hp",
-   "text": "🎧 Harry Potter full-cast audiobook (Audible)",
-   "category": "🛒 SHOPPING"
-  },
-  {
-   "id": "fri-mister",
+   "id": "sat-mister",
    "text": "🕹 Set up MiSTer: gather monitor, power, cable, joystick",
    "category": "🔧 TECH"
   },
   {
-   "id": "fri-viture",
+   "id": "sat-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
