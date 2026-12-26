@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
- "updated": "2026-12-25 18:20 ET",
- "note": "Boxing Day, leave day 16, Owen Sound. Jenn's bus 08:15.",
+ "date": "2026-12-27",
+ "updated": "2026-12-26 18:20 ET",
+ "note": "Sunday, leave day 17, Owen Sound. Closet delivery Monday if ordered.",
  "items": [
   {
    "id": "trellis",
@@ -9,6 +9,16 @@
    "category": "🔗 YOUR LIST",
    "type": "ref",
    "url": "https://henryboo.net/meftrellis/"
+  },
+  {
+   "id": "sun-closet",
+   "text": "🧰 Closet: measure the ceiling (95 in+) and order, if not done yet",
+   "category": "🔴 FIRST"
+  },
+  {
+   "id": "sun-licence",
+   "text": "🪪 Ontario licence arrived at 1080?",
+   "category": "🔴 FIRST"
   },
   {
    "id": "ex-press",
@@ -66,67 +76,67 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "sat-bus",
-   "text": "🚌 08:15 Jenn's bus, Owen Sound Transit Terminal (1020 3rd Ave E)",
-   "category": "🎁 BOXING DAY"
-  },
-  {
-   "id": "sat-jenn-money",
-   "text": "💸 Interac $30 to Jenn (if not done tonight)",
-   "category": "🎁 BOXING DAY"
-  },
-  {
-   "id": "sat-shuffler",
-   "text": "🃏 Card shuffler hunt",
-   "category": "🎁 BOXING DAY"
-  },
-  {
-   "id": "sat-lily",
-   "text": "🛂 Lily signs her passport form",
+   "id": "sun-lily",
+   "text": "🛂 Lily signs her passport form (she's here)",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-photos",
-   "text": "Passport photos for you, Julie and Lily",
+   "id": "sun-floor",
+   "text": "🧹 Clear the closet floor for Monday's delivery",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-tfsa",
-   "text": "💰 TFSA and RRSP: look up the two balances",
+   "id": "sun-matthew",
+   "text": "🎂 Matthew's birthday is tomorrow: card or call",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-matthew",
-   "text": "🎂 Matthew (nephew) Mon 28: card or call?",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "sat-pete",
+   "id": "sun-pete",
    "text": "🎂 Pete (Wed 30): anything besides the two cards?",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-switch",
+   "id": "sun-photos",
+   "text": "Passport photos for you, Julie and Lily",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "sun-tfsa",
+   "text": "💰 TFSA and RRSP: look up the two balances",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "sun-jenn",
+   "text": "💸 Interac $30 to Jenn",
+   "category": "🏠 HOME"
+  },
+  {
+   "id": "sun-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "sat-movie",
+   "id": "sun-movie",
    "text": "🎬 Leave the World Behind (Julia Roberts)",
    "category": "🍿 MOVIES"
   },
   {
-   "id": "sat-shop",
-   "text": "SCOTTeVEST vest and shirts; parabolic heater",
+   "id": "sun-shop",
+   "text": "🃏 Card shuffler (if Boxing Day didn't deliver); SCOTTeVEST; parabolic heater",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "sat-mister",
-   "text": "🕹 Set up MiSTer: gather monitor, power, cable, joystick",
+   "id": "sun-gfn",
+   "text": "🎮 GeForce Now for Lily: her Steam + Nvidia accounts (Outer Worlds 2?)",
    "category": "🔧 TECH"
   },
   {
-   "id": "sat-viture",
+   "id": "sun-mister",
+   "text": "🕹 MiSTer: gather materials; try MZ Plex 1.0",
+   "category": "🔧 TECH"
+  },
+  {
+   "id": "sun-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
