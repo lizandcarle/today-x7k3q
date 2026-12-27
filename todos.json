@@ -1,7 +1,7 @@
 {
- "date": "2026-12-27",
- "updated": "2026-12-26 18:20 ET",
- "note": "Sunday, leave day 17, Owen Sound. Closet delivery Monday if ordered.",
+ "date": "2026-12-28",
+ "updated": "2026-12-27 18:20 ET",
+ "note": "Monday, stat holiday, leave day 18, Owen Sound. Matthew's birthday.",
  "items": [
   {
    "id": "trellis",
@@ -11,12 +11,12 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "sun-closet",
-   "text": "🧰 Closet: measure the ceiling (95 in+) and order, if not done yet",
+   "id": "mon-matthew",
+   "text": "🎂 Matthew's birthday today: call or message",
    "category": "🔴 FIRST"
   },
   {
-   "id": "sun-licence",
+   "id": "mon-licence",
    "text": "🪪 Ontario licence arrived at 1080?",
    "category": "🔴 FIRST"
   },
@@ -76,67 +76,62 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "sun-lily",
-   "text": "🛂 Lily signs her passport form (she's here)",
+   "id": "mon-closet",
+   "text": "🧰 Closet hardware: order brackets, 2 rods, stud finder, SnapToggles (links in iMessage)",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-floor",
-   "text": "🧹 Clear the closet floor for Monday's delivery",
+   "id": "mon-lily",
+   "text": "🛂 Lily signs her passport form",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-matthew",
-   "text": "🎂 Matthew's birthday is tomorrow: card or call",
+   "id": "mon-photos",
+   "text": "📸 Passport photos for you, Julie and Lily",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-pete",
+   "id": "mon-pete",
    "text": "🎂 Pete (Wed 30): anything besides the two cards?",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-photos",
-   "text": "Passport photos for you, Julie and Lily",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "sun-tfsa",
+   "id": "mon-tfsa",
    "text": "💰 TFSA and RRSP: look up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-jenn",
+   "id": "mon-jenn",
    "text": "💸 Interac $30 to Jenn",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-switch",
+   "id": "mon-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "sun-movie",
+   "id": "mon-movie",
    "text": "🎬 Leave the World Behind (Julia Roberts)",
    "category": "🍿 MOVIES"
   },
   {
-   "id": "sun-shop",
-   "text": "🃏 Card shuffler (if Boxing Day didn't deliver); SCOTTeVEST; parabolic heater",
+   "id": "mon-shop",
+   "text": "🖨 Printer power cord (IEC C13); card shuffler; SCOTTeVEST; parabolic heater",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "sun-gfn",
+   "id": "mon-gfn",
    "text": "🎮 GeForce Now for Lily: her Steam + Nvidia accounts (Outer Worlds 2?)",
    "category": "🔧 TECH"
   },
   {
-   "id": "sun-mister",
+   "id": "mon-mister",
    "text": "🕹 MiSTer: gather materials; try MZ Plex 1.0",
    "category": "🔧 TECH"
   },
   {
-   "id": "sun-viture",
+   "id": "mon-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
