@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28",
- "updated": "2026-12-27 18:20 ET",
- "note": "Monday, stat holiday, leave day 18, Owen Sound. Matthew's birthday.",
+ "date": "2026-12-29",
+ "updated": "2026-12-28 18:20 ET",
+ "note": "Tuesday, leave day 19, Owen Sound. Garbage day; Pete tomorrow.",
  "items": [
   {
    "id": "trellis",
@@ -11,12 +11,17 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "mon-matthew",
-   "text": "🎂 Matthew's birthday today: call or message",
+   "id": "tue-bins",
+   "text": "🗑 Garbage + green bin out by 7 a.m. (bag tags)",
    "category": "🔴 FIRST"
   },
   {
-   "id": "mon-licence",
+   "id": "tue-pete",
+   "text": "🎂 Pete's birthday is tomorrow: cards staged, anything else?",
+   "category": "🔴 FIRST"
+  },
+  {
+   "id": "tue-licence",
    "text": "🪪 Ontario licence arrived at 1080?",
    "category": "🔴 FIRST"
   },
@@ -76,62 +81,52 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "mon-closet",
-   "text": "🧰 Closet hardware: order brackets, 2 rods, stud finder, SnapToggles (links in iMessage)",
+   "id": "tue-closet",
+   "text": "🧰 Closet hardware: install when it arrives (walkthrough in the closet README)",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-lily",
+   "id": "tue-lily",
    "text": "🛂 Lily signs her passport form",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-photos",
+   "id": "tue-photos",
    "text": "📸 Passport photos for you, Julie and Lily",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-pete",
-   "text": "🎂 Pete (Wed 30): anything besides the two cards?",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "mon-tfsa",
+   "id": "tue-tfsa",
    "text": "💰 TFSA and RRSP: look up the two balances",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-jenn",
-   "text": "💸 Interac $30 to Jenn",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "mon-switch",
+   "id": "tue-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "mon-movie",
+   "id": "tue-movie",
    "text": "🎬 Leave the World Behind (Julia Roberts)",
    "category": "🍿 MOVIES"
   },
   {
-   "id": "mon-shop",
-   "text": "🖨 Printer power cord (IEC C13); card shuffler; SCOTTeVEST; parabolic heater",
+   "id": "tue-shop",
+   "text": "🃏 Card shuffler; SCOTTeVEST; parabolic heater",
    "category": "🛒 SHOPPING"
   },
   {
-   "id": "mon-gfn",
-   "text": "🎮 GeForce Now for Lily: her Steam + Nvidia accounts (Outer Worlds 2?)",
+   "id": "tue-gfn",
+   "text": "🎮 GeForce Now for Lily (Outer Worlds 2?)",
    "category": "🔧 TECH"
   },
   {
-   "id": "mon-mister",
+   "id": "tue-mister",
    "text": "🕹 MiSTer: gather materials; try MZ Plex 1.0",
    "category": "🔧 TECH"
   },
   {
-   "id": "mon-viture",
+   "id": "tue-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
