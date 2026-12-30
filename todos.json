@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30",
- "updated": "2026-12-29 18:20 ET",
- "note": "Wednesday, leave day 20, Owen Sound. Pete's birthday; NYE eve.",
+ "date": "2026-12-31",
+ "updated": "2026-12-30 18:15 ET",
+ "note": "Thursday, New Year's Eve, leave day 21, Owen Sound.",
  "items": [
   {
    "id": "trellis",
@@ -11,18 +11,18 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "wed-pete",
-   "text": "🎂 Pete's birthday today: both cards are in the morning brief",
+   "id": "thu-nye",
+   "text": "🥂 New Year's Eve tonight",
    "category": "🔴 FIRST"
   },
   {
-   "id": "wed-licence",
-   "text": "🪪 Ontario licence arrived at 1080?",
+   "id": "thu-lily",
+   "text": "🛂 Lily signs her passport form (she leaves Sun 08:15)",
    "category": "🔴 FIRST"
   },
   {
-   "id": "wed-lily",
-   "text": "🛂 Lily signs her passport form (before she leaves)",
+   "id": "thu-audio",
+   "text": "🎧 Collect the Christmas audiobooks (by Friday)",
    "category": "🔴 FIRST"
   },
   {
@@ -81,47 +81,42 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "wed-closet",
-   "text": "🧰 Closet: install if the hardware arrived (walkthrough in the closet README)",
-   "category": "🏠 HOME"
-  },
-  {
-   "id": "wed-photos",
+   "id": "thu-photos",
    "text": "📸 Passport photos for you, Julie and Lily",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-posters",
-   "text": "🖼 Print the posters: two Kill Screens (20×30 or 24×36) + Don Quixote (20×20 or 24×24)",
+   "id": "thu-posters",
+   "text": "🖼 Walmart posters: pick up when the ready email lands",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-nye",
-   "text": "🥂 NYE tomorrow: anything to pick up?",
+   "id": "thu-closet",
+   "text": "🧰 Closet install, if the hardware arrived",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-switch",
+   "id": "thu-switch",
    "text": "Plug in the Belkin smart switch",
    "category": "🏠 HOME"
   },
   {
-   "id": "wed-shop",
-   "text": "🛋 Beanbag (Thursday delivery = paid fastest); SCOTTeVEST; parabolic heater",
-   "category": "🛒 SHOPPING"
+   "id": "thu-sun",
+   "text": "🚌 Sun 3 Jan: Lily at the Transit Terminal by 08:00",
+   "category": "📅 COMING UP"
   },
   {
-   "id": "wed-gfn",
+   "id": "thu-gfn",
    "text": "🎮 GeForce Now for Lily (Outer Worlds 2?)",
    "category": "🔧 TECH"
   },
   {
-   "id": "wed-mister",
+   "id": "thu-mister",
    "text": "🕹 MiSTer: gather materials; try MZ Plex 1.0",
    "category": "🔧 TECH"
   },
   {
-   "id": "wed-viture",
+   "id": "thu-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
