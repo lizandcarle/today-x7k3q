@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "updated": "2026-12-30 18:15 ET",
- "note": "Thursday, New Year's Eve, leave day 21, Owen Sound.",
+ "date": "2027-01-01",
+ "updated": "2026-12-31 18:15 ET",
+ "note": "Friday, New Year's Day 2027, leave day 22, Owen Sound. Fly home Tue 5 Jan.",
  "items": [
   {
    "id": "trellis",
@@ -11,18 +11,18 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "thu-nye",
-   "text": "🥂 New Year's Eve tonight",
+   "id": "fri-ny",
+   "text": "🎉 New Year's Day: rest is permitted",
    "category": "🔴 FIRST"
   },
   {
-   "id": "thu-lily",
-   "text": "🛂 Lily signs her passport form (she leaves Sun 08:15)",
+   "id": "fri-form",
+   "text": "🖨 Print Lily's passport form; she signs before Sunday",
    "category": "🔴 FIRST"
   },
   {
-   "id": "thu-audio",
-   "text": "🎧 Collect the Christmas audiobooks (by Friday)",
+   "id": "fri-lily",
+   "text": "🧳 Lily packs (FlixBus Sun 08:15, terminal by 08:00)",
    "category": "🔴 FIRST"
   },
   {
@@ -81,42 +81,37 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "thu-photos",
-   "text": "📸 Passport photos for you, Julie and Lily",
+   "id": "fri-photos",
+   "text": "📸 Passport photos x3 (call ahead, holiday hours)",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-posters",
-   "text": "🖼 Walmart posters: pick up when the ready email lands",
+   "id": "fri-depart",
+   "text": "🧳 Before-leaving list: scan office, kitchen reno email, printer, cameras, Nest, shelves",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-closet",
-   "text": "🧰 Closet install, if the hardware arrived",
+   "id": "fri-closet",
+   "text": "🧰 Closet: install when ready",
    "category": "🏠 HOME"
   },
   {
-   "id": "thu-switch",
-   "text": "Plug in the Belkin smart switch",
-   "category": "🏠 HOME"
+   "id": "fri-shave",
+   "text": "🧴 Shaving cream in a tube (still on the list)",
+   "category": "🛒 SHOPPING"
   },
   {
-   "id": "thu-sun",
-   "text": "🚌 Sun 3 Jan: Lily at the Transit Terminal by 08:00",
-   "category": "📅 COMING UP"
+   "id": "fri-meter",
+   "text": "💧 Moisture meter for Julie (Amazon.ca picks in the Trellis note)",
+   "category": "🛒 SHOPPING"
   },
   {
-   "id": "thu-gfn",
-   "text": "🎮 GeForce Now for Lily (Outer Worlds 2?)",
-   "category": "🔧 TECH"
-  },
-  {
-   "id": "thu-mister",
+   "id": "fri-mister",
    "text": "🕹 MiSTer: gather materials; try MZ Plex 1.0",
    "category": "🔧 TECH"
   },
   {
-   "id": "thu-viture",
+   "id": "fri-viture",
    "text": "🥽 VITURE claim: search Gmail for 'viture'",
    "category": "🔧 TECH"
   }
