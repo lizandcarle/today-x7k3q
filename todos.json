@@ -1,7 +1,7 @@
 {
- "date": "2027-01-01",
- "updated": "2026-12-31 18:15 ET",
- "note": "Friday, New Year's Day 2027, leave day 22, Owen Sound. Fly home Tue 5 Jan.",
+ "date": "2027-01-02",
+ "updated": "2027-01-01 18:20 ET",
+ "note": "Saturday 2 Jan, leave day 23, Owen Sound. Lily heads back to Trent tomorrow 08:15. Fly home Tue 5 Jan.",
  "items": [
   {
    "id": "trellis",
@@ -11,18 +11,18 @@
    "url": "https://henryboo.net/meftrellis/"
   },
   {
-   "id": "fri-ny",
-   "text": "🎉 New Year's Day: rest is permitted",
+   "id": "sat-cards",
+   "text": "💳 Bank accounts + card bills paid (still open from today)",
    "category": "🔴 FIRST"
   },
   {
-   "id": "fri-form",
-   "text": "🖨 Print Lily's passport form; she signs before Sunday",
+   "id": "sat-form",
+   "text": "🖨 Lily's passport form printed and signed (she leaves tomorrow)",
    "category": "🔴 FIRST"
   },
   {
-   "id": "fri-lily",
-   "text": "🧳 Lily packs (FlixBus Sun 08:15, terminal by 08:00)",
+   "id": "sat-ticket",
+   "text": "🎟 Lily's FlixBus ticket on her phone; who drives Sun 07:45",
    "category": "🔴 FIRST"
   },
   {
@@ -81,18 +81,18 @@
    "text": "🍽 Dictate meals to Orson; running total comes back"
   },
   {
-   "id": "fri-photos",
-   "text": "📸 Passport photos x3 (call ahead, holiday hours)",
+   "id": "sat-photos",
+   "text": "📸 Passport photos x3, while Lily is still here",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-depart",
-   "text": "🧳 Before-leaving list: scan office, kitchen reno email, printer, cameras, Nest, shelves",
+   "id": "sat-depart",
+   "text": "🧳 Before-leaving: pick two of scan office, printer, shelves",
    "category": "🏠 HOME"
   },
   {
-   "id": "fri-closet",
-   "text": "🧰 Closet: install when ready",
+   "id": "sat-don",
+   "text": "🖼 Hang Don Quixote (stud found, slack in the wire)",
    "category": "🏠 HOME"
   },
   {
@@ -103,6 +103,11 @@
   {
    "id": "fri-meter",
    "text": "💧 Moisture meter for Julie (Amazon.ca picks in the Trellis note)",
+   "category": "🛒 SHOPPING"
+  },
+  {
+   "id": "sat-casas",
+   "text": "🖼 Upload the two Casas prints to Walmart",
    "category": "🛒 SHOPPING"
   },
   {
